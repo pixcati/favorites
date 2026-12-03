@@ -852,52 +852,52 @@
                         },
                         {
                             "id": "site-3-16",
+                            "title": "术语查询",
+                            "description": "查询各领域专业术语",
+                            "url": "http:\/\/www.termonline.cn\/",
+                            "icon": "https:\/\/favicon.im\/termonline.cn"
+                        },
+                        {
+                            "id": "site-3-17",
                             "title": "医药信息查询",
                             "description": "中国医药信息查询平台",
                             "url": "https:\/\/www.dayi.org.cn\/",
                             "icon": "https:\/\/favicon.im\/www.dayi.org.cn"
                         },
                         {
-                            "id": "site-3-17",
+                            "id": "site-3-18",
                             "title": "食物营养查询",
-                            "description": "食物营养成分查询",
+                            "description": "食物营养成分与科学食疗方案",
                             "url": "https:\/\/www.foodwake.cn\/",
                             "icon": "https:\/\/favicon.im\/foodwake.cn"
                         },
                         {
-                            "id": "site-3-18",
+                            "id": "site-3-19",
                             "title": "Versus",
                             "description": "万物皆可对比",
                             "url": "https:\/\/versus.com\/cn",
                             "icon": "https:\/\/favicon.im\/versus.com"
                         },
                         {
-                            "id": "site-3-19",
+                            "id": "site-3-20",
                             "title": "Shodan",
                             "description": "Shodan",
                             "url": "https:\/\/www.shodan.io\/",
                             "icon": "https:\/\/favicon.im\/www.shodan.io"
                         },
                         {
-                            "id": "site-3-20",
+                            "id": "site-3-21",
                             "title": "钟馗之眼",
                             "description": "ZoomEye",
                             "url": "https:\/\/www.zoomeye.org\/",
                             "icon": "https:\/\/favicon.im\/www.zoomeye.org"
                         },
                         {
-                            "id": "site-3-21",
+                            "id": "site-3-22",
                             "title": "探索者小舒",
                             "description": "在多个引擎间切换搜索",
                             "url": "https:\/\/xiaoshuapp.com\/explorer\/",
                             "icon": "https:\/\/favicon.im\/xiaoshuapp.com"
-                        },
-                        {
-                            "id": "site-3-22",
-                            "title": "术语查询",
-                            "description": "不懂的术语，在这里查询",
-                            "url": "http:\/\/www.termonline.cn\/",
-                            "icon": "https:\/\/favicon.im\/termonline.cn"
                         }
                     ]
                 }
@@ -3344,318 +3344,325 @@
                         },
                         {
                             "id": "site-14-5",
+                            "title": "书格",
+                            "description": "在线古籍图书馆",
+                            "url": "https:\/\/www.shuge.org\/",
+                            "icon": "https:\/\/favicon.im\/shuge.org"
+                        },
+                        {
+                            "id": "site-14-6",
                             "title": "知识图谱",
                             "description": "古籍领域知识图谱，包含各种人物、地点之间的相互关系",
                             "url": "https:\/\/cnkgraph.com\/",
                             "icon": "https:\/\/favicon.im\/cnkgraph.com"
                         },
                         {
-                            "id": "site-14-6",
-                            "title": "海棠诗社",
-                            "description": "古韵今风，海棠诗梦间",
-                            "url": "https:\/\/haitang.app\/",
-                            "icon": "https:\/\/favicon.im\/haitang.app"
-                        },
-                        {
                             "id": "site-14-7",
-                            "title": "时光图书馆",
-                            "description": "老期刊、老课本、老报纸、古籍、书画、乐谱等",
-                            "url": "https:\/\/atimebook.com\/",
-                            "icon": "https:\/\/favicon.im\/atimebook.com"
-                        },
-                        {
-                            "id": "site-14-8",
-                            "title": "高质量网站集",
-                            "description": "探索互联网上的高质量内容",
-                            "url": "https:\/\/i.pixcat.cn\/hu-lian-wang-shang-de-gao-zhi-liang-nei-rong",
-                            "icon": "https:\/\/favicon.im\/i.pixcat.cn"
-                        },
-                        {
-                            "id": "site-14-9",
-                            "title": "互联网知识地图",
-                            "description": "互联网知识地图",
-                            "url": "https:\/\/yunyinghui.feishu.cn\/wiki\/QrvDwaNt4icE2qkZTPSccNKInhh",
-                            "icon": "https:\/\/favicon.im\/yunyinghui.feishu.cn"
-                        },
-                        {
-                            "id": "site-14-10",
-                            "title": "电报优质频道集 ①",
-                            "description": "Telegram 上不错的频道与群组",
-                            "url": "https:\/\/rectg.com\/",
-                            "icon": "https:\/\/favicon.im\/rectg.com"
-                        },
-                        {
-                            "id": "site-14-11",
-                            "title": "电报优质频道集 ②",
-                            "description": "Telegram 上不错的频道与群组",
-                            "url": "https:\/\/r.pixcat.cn\/itgoyo\/TelegramGroup",
-                            "icon": "https:\/\/favicon.im\/github.com"
-                        },
-                        {
-                            "id": "site-14-12",
-                            "title": "我的Github书单",
-                            "description": "在 Github 上标星的那些书单项目",
-                            "url": "https:\/\/github.com\/pixcati?submit=Search&q=book&tab=stars",
-                            "icon": "https:\/\/favicon.im\/github.com"
-                        },
-                        {
-                            "id": "site-14-13",
-                            "title": "编程随想的图书收藏",
-                            "description": "网友收藏的电子书清单",
-                            "url": "https:\/\/github.com\/programthink\/books\/blob\/master\/README.wiki",
-                            "icon": "https:\/\/favicon.im\/github.com"
-                        },
-                        {
-                            "id": "site-14-14",
-                            "title": "中国哲学书电子化计划",
-                            "description": "中国哲学书电子化计划",
-                            "url": "https:\/\/ctext.org\/zhs",
-                            "icon": "https:\/\/favicon.im\/ctext.org"
-                        },
-                        {
-                            "id": "site-14-15",
-                            "title": "中小学网课大全",
-                            "description": "国家中小学智慧教育平台",
-                            "url": "https:\/\/basic.smartedu.cn\/",
-                            "icon": "https:\/\/favicon.im\/basic.smartedu.cn"
-                        },
-                        {
-                            "id": "site-14-16",
-                            "title": "中小学教材电子版",
-                            "description": "人民教育出版社教材合集",
-                            "url": "https:\/\/jc.pep.com.cn\/",
-                            "icon": "https:\/\/favicon.im\/jc.pep.com.cn"
-                        },
-                        {
-                            "id": "site-14-17",
-                            "title": "国家高等教育",
-                            "description": "国家高等教育智慧教育平台",
-                            "url": "https:\/\/www.chinaooc.com.cn\/",
-                            "icon": "https:\/\/favicon.im\/www.chinaooc.com.cn"
-                        },
-                        {
-                            "id": "site-14-18",
-                            "title": "国家职业教育",
-                            "description": "国家职业教育智慧教育平台",
-                            "url": "https:\/\/vocational.smartedu.cn\/",
-                            "icon": "https:\/\/favicon.im\/vocational.smartedu.cn"
-                        },
-                        {
-                            "id": "site-14-19",
-                            "title": "终身教育平台",
-                            "description": "终身教育平台",
-                            "url": "https:\/\/le.ouchn.cn\/",
-                            "icon": "https:\/\/favicon.im\/le.ouchn.cn"
-                        },
-                        {
-                            "id": "site-14-20",
-                            "title": "在Github上大学",
-                            "description": "Github 上共享的电子教材与课程资源",
-                            "url": "https:\/\/i.pixcat.cn\/github-shang-de-xue-xi-zi-yuan",
-                            "icon": "https:\/\/favicon.im\/i.pixcat.cn"
-                        },
-                        {
-                            "id": "site-14-21",
-                            "title": "Github上的公共书库",
-                            "description": "Github 上共享电子书或学习资源",
-                            "url": "https:\/\/gitcn.org\/topics\/books",
-                            "icon": "https:\/\/favicon.im\/gitcn.org"
-                        },
-                        {
-                            "id": "site-14-22",
-                            "title": "科普中国辟谣频道",
-                            "description": "科普中国辟谣频道",
-                            "url": "https:\/\/piyao.kepuchina.cn\/",
-                            "icon": "https:\/\/favicon.im\/piyao.kepuchina.cn"
-                        },
-                        {
-                            "id": "site-14-23",
-                            "title": "每月科学流言榜",
-                            "description": "精选每月的流言，并通过科学的方式其真相",
-                            "url": "https:\/\/www.cdstm.cn\/subjects\/kxlyb\/",
-                            "icon": "https:\/\/favicon.im\/www.cdstm.cn"
-                        },
-                        {
-                            "id": "site-14-24",
-                            "title": "学吧导航",
-                            "description": "学习资源导航",
-                            "url": "https:\/\/www.xue8nav.com\/",
-                            "icon": "https:\/\/favicon.im\/www.xue8nav.com"
-                        },
-                        {
-                            "id": "site-14-25",
-                            "title": "CN5学术导航",
-                            "description": "文献检索、科研资源与论文工具等",
-                            "url": "https:\/\/cnspub.com\/",
-                            "icon": "https:\/\/favicon.im\/cnspub.com"
-                        },
-                        {
-                            "id": "site-14-26",
-                            "title": "paper2x科研导航",
-                            "description": "文献检索、科研资源与论文工具等",
-                            "url": "https:\/\/paper2x.noedgeai.com\/",
-                            "icon": "https:\/\/favicon.im\/paper2x.noedgeai.com"
-                        },
-                        {
-                            "id": "site-14-27",
-                            "title": "渐构",
-                            "description": "渐构 Modevol",
-                            "url": "https:\/\/www.modevol.com\/",
-                            "icon": "https:\/\/favicon.im\/www.modevol.com"
-                        },
-                        {
-                            "id": "site-14-28",
-                            "title": "安娜的档案",
-                            "description": "37668190 本图书、105786988 篇论文",
-                            "url": "https:\/\/zh.annas-archive.org\/",
-                            "icon": "https:\/\/favicon.im\/zh.annas-archive.org"
-                        },
-                        {
-                            "id": "site-14-29",
-                            "title": "默沙东诊疗手册",
-                            "description": "使用最广泛的医学信息资源之一",
-                            "url": "https:\/\/www.msdmanuals.cn\/home",
-                            "icon": "https:\/\/favicon.im\/www.msdmanuals.cn"
-                        },
-                        {
-                            "id": "site-14-30",
-                            "title": "在家做饭指南",
-                            "description": "程序员在家做饭方法指南",
-                            "url": "https:\/\/cook.aiursoft.com\/",
-                            "icon": "https:\/\/favicon.im\/cook.aiursoft.com"
-                        },
-                        {
-                            "id": "site-14-31",
-                            "title": "食用手册",
-                            "description": "好的，今天我们来做菜",
-                            "url": "https:\/\/cook.yunyoujun.cn\/",
-                            "icon": "https:\/\/favicon.im\/cook.yunyoujun.cn"
-                        },
-                        {
-                            "id": "site-14-32",
-                            "title": "CookLikeHOC",
-                            "description": "像老乡鸡那样做菜",
-                            "url": "https:\/\/cooklikehoc.soilzhu.su\/",
-                            "icon": "https:\/\/favicon.im\/cooklikehoc.soilzhu.su"
-                        },
-                        {
-                            "id": "site-14-33",
-                            "title": "中国居民膳食指南",
-                            "description": "中国居民膳食指南",
-                            "url": "http:\/\/dg.cnsoc.org\/",
-                            "icon": "https:\/\/favicon.im\/dg.cnsoc.org"
-                        },
-                        {
-                            "id": "site-14-34",
-                            "title": "人生进阶指南",
-                            "description": "AI 时代终身学习指南，持续学习、真实项目与人生进阶",
-                            "url": "https:\/\/byoungd.github.io\/up\/",
-                            "icon": "https:\/\/favicon.im\/byoungd.github.io"
-                        },
-                        {
-                            "id": "site-14-35",
-                            "title": "高性价比人生指南",
-                            "description": "用最少的钱、时间和精力换回寿命、金钱和人身自由",
-                            "url": "https:\/\/eternity4719.github.io\/HowToLiveBetter\/",
-                            "icon": "https:\/\/favicon.im\/eternity4719.github.io"
-                        },
-                        {
-                            "id": "site-14-36",
-                            "title": "人间防骗指南",
-                            "description": "常见骗局逐个拆解，附真实案例与自查清单",
-                            "url": "https:\/\/qerssd.github.io\/HowToAvoidScams\/",
-                            "icon": "https:\/\/favicon.im\/qerssd.github.io"
-                        },
-                        {
-                            "id": "site-14-37",
-                            "title": "城市租房生存指南",
-                            "description": "租房小白修炼手册",
-                            "url": "https:\/\/zufang.ababtools.com\/",
-                            "icon": "https:\/\/favicon.im\/zufang.ababtools.com"
-                        },
-                        {
-                            "id": "site-14-38",
-                            "title": "大学生的百科全书",
-                            "description": "专为大学生群体打造的知识共享平台，助力学业与社会衔接",
-                            "url": "https:\/\/ac-wiki.org\/",
-                            "icon": "https:\/\/favicon.im\/ac-wiki.org"
-                        },
-                        {
-                            "id": "site-14-39",
-                            "title": "大学生活质量指北",
-                            "description": "招生时不写明但实际影响生活质量的详尽信息",
-                            "url": "https:\/\/colleges.chat\/",
-                            "icon": "https:\/\/favicon.im\/colleges.chat"
-                        },
-                        {
-                            "id": "site-14-40",
-                            "title": "你缺失的计算机课",
-                            "description": "你缺失的那门计算机课",
-                            "url": "https:\/\/www.criwits.top\/missing\/",
-                            "icon": "https:\/\/favicon.im\/www.criwits.top"
-                        },
-                        {
-                            "id": "site-14-41",
-                            "title": "计算机自学指南",
-                            "description": "CS 自学指南",
-                            "url": "https:\/\/csdiy.wiki\/",
-                            "icon": "https:\/\/favicon.im\/csdiy.wiki"
-                        },
-                        {
-                            "id": "site-14-42",
-                            "title": "程序员延寿指南",
-                            "description": "如何活得更久",
-                            "url": "https:\/\/r.pixcat.cn\/geekan\/HowToLiveLonger",
-                            "icon": "https:\/\/favicon.im\/github.com"
-                        },
-                        {
-                            "id": "site-14-43",
-                            "title": "GPT调教指南",
-                            "description": "ChatGPT、LLMs 中文调教指南",
-                            "url": "https:\/\/github.com\/PlexPt\/awesome-chatgpt-prompts-zh",
-                            "icon": "https:\/\/favicon.im\/github.com"
-                        },
-                        {
-                            "id": "site-14-44",
-                            "title": "ClawPath",
-                            "description": "OpenClaw 最短上手路径",
-                            "url": "https:\/\/clawpath.dev\/",
-                            "icon": "https:\/\/favicon.im\/clawpath.dev"
-                        },
-                        {
-                            "id": "site-14-45",
-                            "title": "全历史",
-                            "description": "深入了解历史画廊",
-                            "url": "https:\/\/www.allhistory.com\/",
-                            "icon": "https:\/\/favicon.im\/allhistory.com"
-                        },
-                        {
-                            "id": "site-14-46",
-                            "title": "观沧海",
-                            "description": "地图分享知识",
-                            "url": "https:\/\/ageeye.app.ditushu.com\/",
-                            "icon": "https:\/\/favicon.im\/ageeye.app.ditushu.com"
-                        },
-                        {
-                            "id": "site-14-47",
                             "title": "古文岛",
                             "description": "古诗文经典传承",
                             "url": "https:\/\/www.guwendao.net\/",
                             "icon": "https:\/\/favicon.im\/guwendao.net"
                         },
                         {
-                            "id": "site-14-48",
+                            "id": "site-14-8",
+                            "title": "海棠诗社",
+                            "description": "古韵今风，海棠诗梦间",
+                            "url": "https:\/\/haitang.app\/",
+                            "icon": "https:\/\/favicon.im\/haitang.app"
+                        },
+                        {
+                            "id": "site-14-9",
+                            "title": "时光图书馆",
+                            "description": "老期刊、老课本、老报纸、古籍、书画、乐谱等",
+                            "url": "https:\/\/atimebook.com\/",
+                            "icon": "https:\/\/favicon.im\/atimebook.com"
+                        },
+                        {
+                            "id": "site-14-10",
+                            "title": "高质量网站集",
+                            "description": "探索互联网上的高质量内容",
+                            "url": "https:\/\/i.pixcat.cn\/hu-lian-wang-shang-de-gao-zhi-liang-nei-rong",
+                            "icon": "https:\/\/favicon.im\/i.pixcat.cn"
+                        },
+                        {
+                            "id": "site-14-11",
+                            "title": "互联网知识地图",
+                            "description": "互联网知识地图",
+                            "url": "https:\/\/yunyinghui.feishu.cn\/wiki\/QrvDwaNt4icE2qkZTPSccNKInhh",
+                            "icon": "https:\/\/favicon.im\/yunyinghui.feishu.cn"
+                        },
+                        {
+                            "id": "site-14-12",
+                            "title": "电报优质频道集 ①",
+                            "description": "Telegram 上不错的频道与群组",
+                            "url": "https:\/\/rectg.com\/",
+                            "icon": "https:\/\/favicon.im\/rectg.com"
+                        },
+                        {
+                            "id": "site-14-13",
+                            "title": "电报优质频道集 ②",
+                            "description": "Telegram 上不错的频道与群组",
+                            "url": "https:\/\/r.pixcat.cn\/itgoyo\/TelegramGroup",
+                            "icon": "https:\/\/favicon.im\/github.com"
+                        },
+                        {
+                            "id": "site-14-14",
+                            "title": "我的Github书单",
+                            "description": "在 Github 上标星的那些书单项目",
+                            "url": "https:\/\/github.com\/pixcati?submit=Search&q=book&tab=stars",
+                            "icon": "https:\/\/favicon.im\/github.com"
+                        },
+                        {
+                            "id": "site-14-15",
+                            "title": "编程随想的图书收藏",
+                            "description": "网友收藏的电子书清单",
+                            "url": "https:\/\/github.com\/programthink\/books\/blob\/master\/README.wiki",
+                            "icon": "https:\/\/favicon.im\/github.com"
+                        },
+                        {
+                            "id": "site-14-16",
+                            "title": "中国哲学书电子化计划",
+                            "description": "中国哲学书电子化计划",
+                            "url": "https:\/\/ctext.org\/zhs",
+                            "icon": "https:\/\/favicon.im\/ctext.org"
+                        },
+                        {
+                            "id": "site-14-17",
+                            "title": "中小学网课大全",
+                            "description": "国家中小学智慧教育平台",
+                            "url": "https:\/\/basic.smartedu.cn\/",
+                            "icon": "https:\/\/favicon.im\/basic.smartedu.cn"
+                        },
+                        {
+                            "id": "site-14-18",
+                            "title": "中小学教材电子版",
+                            "description": "人民教育出版社教材合集",
+                            "url": "https:\/\/jc.pep.com.cn\/",
+                            "icon": "https:\/\/favicon.im\/jc.pep.com.cn"
+                        },
+                        {
+                            "id": "site-14-19",
+                            "title": "国家高等教育",
+                            "description": "国家高等教育智慧教育平台",
+                            "url": "https:\/\/www.chinaooc.com.cn\/",
+                            "icon": "https:\/\/favicon.im\/www.chinaooc.com.cn"
+                        },
+                        {
+                            "id": "site-14-20",
+                            "title": "国家职业教育",
+                            "description": "国家职业教育智慧教育平台",
+                            "url": "https:\/\/vocational.smartedu.cn\/",
+                            "icon": "https:\/\/favicon.im\/vocational.smartedu.cn"
+                        },
+                        {
+                            "id": "site-14-21",
+                            "title": "终身教育平台",
+                            "description": "终身教育平台",
+                            "url": "https:\/\/le.ouchn.cn\/",
+                            "icon": "https:\/\/favicon.im\/le.ouchn.cn"
+                        },
+                        {
+                            "id": "site-14-22",
+                            "title": "官方学习资源平台汇总",
+                            "description": "国家队官方学习资源平台合集",
+                            "url": "https:\/\/i.pixcat.cn\/guan-fang-xue-xi-zi-yuan-ping-tai-hui-zong",
+                            "icon": "https:\/\/favicon.im\/i.pixcat.cn"
+                        },
+                        {
+                            "id": "site-14-23",
                             "title": "考试酷",
                             "description": "免费的在线学习考试系统",
                             "url": "https:\/\/www.examcoo.com\/index\/ku",
                             "icon": "https:\/\/favicon.im\/examcoo.com"
                         },
                         {
+                            "id": "site-14-24",
+                            "title": "在Github上大学",
+                            "description": "Github 上共享的电子教材与课程资源",
+                            "url": "https:\/\/i.pixcat.cn\/github-shang-de-xue-xi-zi-yuan",
+                            "icon": "https:\/\/favicon.im\/i.pixcat.cn"
+                        },
+                        {
+                            "id": "site-14-25",
+                            "title": "Github上的公共书库",
+                            "description": "Github 上共享电子书或学习资源",
+                            "url": "https:\/\/gitcn.org\/topics\/books",
+                            "icon": "https:\/\/favicon.im\/gitcn.org"
+                        },
+                        {
+                            "id": "site-14-26",
+                            "title": "科普中国辟谣频道",
+                            "description": "科普中国辟谣频道",
+                            "url": "https:\/\/piyao.kepuchina.cn\/",
+                            "icon": "https:\/\/favicon.im\/piyao.kepuchina.cn"
+                        },
+                        {
+                            "id": "site-14-27",
+                            "title": "每月科学流言榜",
+                            "description": "精选每月的流言，并通过科学的方式其真相",
+                            "url": "https:\/\/www.cdstm.cn\/subjects\/kxlyb\/",
+                            "icon": "https:\/\/favicon.im\/www.cdstm.cn"
+                        },
+                        {
+                            "id": "site-14-28",
+                            "title": "学吧导航",
+                            "description": "学习资源导航",
+                            "url": "https:\/\/www.xue8nav.com\/",
+                            "icon": "https:\/\/favicon.im\/www.xue8nav.com"
+                        },
+                        {
+                            "id": "site-14-29",
+                            "title": "CN5学术导航",
+                            "description": "文献检索、科研资源与论文工具等",
+                            "url": "https:\/\/cnspub.com\/",
+                            "icon": "https:\/\/favicon.im\/cnspub.com"
+                        },
+                        {
+                            "id": "site-14-30",
+                            "title": "paper2x科研导航",
+                            "description": "文献检索、科研资源与论文工具等",
+                            "url": "https:\/\/paper2x.noedgeai.com\/",
+                            "icon": "https:\/\/favicon.im\/paper2x.noedgeai.com"
+                        },
+                        {
+                            "id": "site-14-31",
+                            "title": "渐构",
+                            "description": "渐构 Modevol",
+                            "url": "https:\/\/www.modevol.com\/",
+                            "icon": "https:\/\/favicon.im\/www.modevol.com"
+                        },
+                        {
+                            "id": "site-14-32",
+                            "title": "安娜的档案",
+                            "description": "37668190 本图书、105786988 篇论文",
+                            "url": "https:\/\/zh.annas-archive.org\/",
+                            "icon": "https:\/\/favicon.im\/zh.annas-archive.org"
+                        },
+                        {
+                            "id": "site-14-33",
+                            "title": "默沙东诊疗手册",
+                            "description": "使用最广泛的医学信息资源之一",
+                            "url": "https:\/\/www.msdmanuals.cn\/home",
+                            "icon": "https:\/\/favicon.im\/www.msdmanuals.cn"
+                        },
+                        {
+                            "id": "site-14-34",
+                            "title": "在家做饭指南",
+                            "description": "程序员在家做饭方法指南",
+                            "url": "https:\/\/cook.aiursoft.com\/",
+                            "icon": "https:\/\/favicon.im\/cook.aiursoft.com"
+                        },
+                        {
+                            "id": "site-14-35",
+                            "title": "食用手册",
+                            "description": "好的，今天我们来做菜",
+                            "url": "https:\/\/cook.yunyoujun.cn\/",
+                            "icon": "https:\/\/favicon.im\/cook.yunyoujun.cn"
+                        },
+                        {
+                            "id": "site-14-36",
+                            "title": "CookLikeHOC",
+                            "description": "像老乡鸡那样做菜",
+                            "url": "https:\/\/cooklikehoc.soilzhu.su\/",
+                            "icon": "https:\/\/favicon.im\/cooklikehoc.soilzhu.su"
+                        },
+                        {
+                            "id": "site-14-37",
+                            "title": "中国居民膳食指南",
+                            "description": "中国居民膳食指南",
+                            "url": "http:\/\/dg.cnsoc.org\/",
+                            "icon": "https:\/\/favicon.im\/dg.cnsoc.org"
+                        },
+                        {
+                            "id": "site-14-38",
+                            "title": "人生进阶指南",
+                            "description": "AI 时代终身学习指南，持续学习、真实项目与人生进阶",
+                            "url": "https:\/\/byoungd.github.io\/up\/",
+                            "icon": "https:\/\/favicon.im\/byoungd.github.io"
+                        },
+                        {
+                            "id": "site-14-39",
+                            "title": "高性价比人生指南",
+                            "description": "用最少的钱、时间和精力换回寿命、金钱和人身自由",
+                            "url": "https:\/\/eternity4719.github.io\/HowToLiveBetter\/",
+                            "icon": "https:\/\/favicon.im\/eternity4719.github.io"
+                        },
+                        {
+                            "id": "site-14-40",
+                            "title": "人间防骗指南",
+                            "description": "常见骗局逐个拆解，附真实案例与自查清单",
+                            "url": "https:\/\/qerssd.github.io\/HowToAvoidScams\/",
+                            "icon": "https:\/\/favicon.im\/qerssd.github.io"
+                        },
+                        {
+                            "id": "site-14-41",
+                            "title": "城市租房生存指南",
+                            "description": "租房小白修炼手册",
+                            "url": "https:\/\/zufang.ababtools.com\/",
+                            "icon": "https:\/\/favicon.im\/zufang.ababtools.com"
+                        },
+                        {
+                            "id": "site-14-42",
+                            "title": "大学生的百科全书",
+                            "description": "专为大学生群体打造的知识共享平台，助力学业与社会衔接",
+                            "url": "https:\/\/ac-wiki.org\/",
+                            "icon": "https:\/\/favicon.im\/ac-wiki.org"
+                        },
+                        {
+                            "id": "site-14-43",
+                            "title": "大学生活质量指北",
+                            "description": "招生时不写明但实际影响生活质量的详尽信息",
+                            "url": "https:\/\/colleges.chat\/",
+                            "icon": "https:\/\/favicon.im\/colleges.chat"
+                        },
+                        {
+                            "id": "site-14-44",
+                            "title": "你缺失的计算机课",
+                            "description": "你缺失的那门计算机课",
+                            "url": "https:\/\/www.criwits.top\/missing\/",
+                            "icon": "https:\/\/favicon.im\/www.criwits.top"
+                        },
+                        {
+                            "id": "site-14-45",
+                            "title": "计算机自学指南",
+                            "description": "CS 自学指南",
+                            "url": "https:\/\/csdiy.wiki\/",
+                            "icon": "https:\/\/favicon.im\/csdiy.wiki"
+                        },
+                        {
+                            "id": "site-14-46",
+                            "title": "程序员延寿指南",
+                            "description": "如何活得更久",
+                            "url": "https:\/\/r.pixcat.cn\/geekan\/HowToLiveLonger",
+                            "icon": "https:\/\/favicon.im\/github.com"
+                        },
+                        {
+                            "id": "site-14-47",
+                            "title": "GPT调教指南",
+                            "description": "ChatGPT、LLMs 中文调教指南",
+                            "url": "https:\/\/github.com\/PlexPt\/awesome-chatgpt-prompts-zh",
+                            "icon": "https:\/\/favicon.im\/github.com"
+                        },
+                        {
+                            "id": "site-14-48",
+                            "title": "ClawPath",
+                            "description": "OpenClaw 最短上手路径",
+                            "url": "https:\/\/clawpath.dev\/",
+                            "icon": "https:\/\/favicon.im\/clawpath.dev"
+                        },
+                        {
                             "id": "site-14-49",
-                            "title": "书格",
-                            "description": "在线古籍图书馆",
-                            "url": "https:\/\/www.shuge.org\/",
-                            "icon": "https:\/\/favicon.im\/shuge.org"
+                            "title": "全历史",
+                            "description": "用时空图谱看历史",
+                            "url": "https:\/\/www.allhistory.com\/",
+                            "icon": "https:\/\/favicon.im\/allhistory.com"
+                        },
+                        {
+                            "id": "site-14-50",
+                            "title": "观沧海",
+                            "description": "把知识标在地图上分享",
+                            "url": "https:\/\/ageeye.app.ditushu.com\/",
+                            "icon": "https:\/\/favicon.im\/ageeye.app.ditushu.com"
                         }
                     ]
                 }
@@ -4304,7 +4311,7 @@
                         {
                             "id": "site-18-6",
                             "title": "Staggeringbeauty",
-                            "description": "一个贱萌的减压家伙",
+                            "description": "跟着鼠标疯狂摇摆的虫子",
                             "url": "http:\/\/www.staggeringbeauty.com\/",
                             "icon": "https:\/\/favicon.im\/staggeringbeauty.com"
                         },
@@ -4345,97 +4352,104 @@
                         },
                         {
                             "id": "site-18-12",
+                            "title": "在线云游观光合集",
+                            "description": "足不出户云游世界",
+                            "url": "https:\/\/i.pixcat.cn\/zai-xian-yun-you-guan-guang-he-ji",
+                            "icon": "https:\/\/favicon.im\/i.pixcat.cn"
+                        },
+                        {
+                            "id": "site-18-13",
                             "title": "网页版操作系统",
                             "description": "在网页中高仿、实际运行、架空模拟的操作系统",
                             "url": "https:\/\/i.pixcat.cn\/wang-ye-ban-de-cao-zuo-xi-tong",
                             "icon": "https:\/\/favicon.im\/i.pixcat.cn"
                         },
                         {
-                            "id": "site-18-13",
+                            "id": "site-18-14",
                             "title": "语音维基",
                             "description": "不同游戏中的角色语音",
                             "url": "https:\/\/voicewiki.cn\/wiki\/",
                             "icon": "https:\/\/favicon.im\/voicewiki.cn"
                         },
                         {
-                            "id": "site-18-14",
+                            "id": "site-18-15",
                             "title": "纪妖",
                             "description": "中国妖怪百集",
                             "url": "https:\/\/www.cbaigui.com\/",
                             "icon": "https:\/\/favicon.im\/cbaigui.com"
                         },
                         {
-                            "id": "site-18-15",
+                            "id": "site-18-16",
                             "title": "骂人宝典",
                             "description": "骂人宝典，祖安语录",
                             "url": "https:\/\/caonima.de\/",
                             "icon": "https:\/\/favicon.im\/caonima.de"
                         },
                         {
-                            "id": "site-18-16",
+                            "id": "site-18-17",
                             "title": "流量消失器",
                             "description": "快速消耗流量卡套餐或目标服务器的流量",
                             "url": "https:\/\/shua.leyz.top\/",
                             "icon": "https:\/\/favicon.im\/shua.leyz.top"
                         },
                         {
-                            "id": "site-18-17",
+                            "id": "site-18-18",
                             "title": "万物皆可旋转",
                             "description": "万物皆可旋转",
                             "url": "https:\/\/bugteas.github.io\/nugget_speens_h5\/index.html",
                             "icon": "https:\/\/favicon.im\/bugteas.github.io"
                         },
                         {
-                            "id": "site-18-18",
+                            "id": "site-18-19",
                             "title": "真实地址生成器",
                             "description": "Real Address Generator",
                             "url": "https:\/\/realaddress.fuyiran.com\/",
                             "icon": "https:\/\/favicon.im\/realaddress.fuyiran.com"
                         },
                         {
-                            "id": "site-18-19",
+                            "id": "site-18-20",
                             "title": "工作时长排行榜",
                             "description": "互联网公司工作时长排行榜",
                             "url": "https:\/\/duibiao.info\/post\/4211",
                             "icon": "https:\/\/favicon.im\/duibiao.info"
                         },
                         {
-                            "id": "site-18-20",
+                            "id": "site-18-21",
                             "title": "AI人生重开手帐",
                             "description": "人生重开模拟器 AI 版本",
                             "url": "https:\/\/re.maa-ai.com\/",
                             "icon": "https:\/\/favicon.im\/re.maa-ai.com"
                         },
                         {
-                            "id": "site-18-21",
+                            "id": "site-18-22",
                             "title": "AI人生引擎",
                             "description": "在任何世界成为你想成为的任何事物",
                             "url": "https:\/\/ailifeengine.zeabur.app\/",
                             "icon": "https:\/\/favicon.im\/ailifeengine.zeabur.app"
                         },
                         {
-                            "id": "site-18-22",
+                            "id": "site-18-23",
                             "title": "蔚蓝档案标题生成器",
                             "description": "蔚蓝档案标题生成器",
                             "url": "https:\/\/lab.nulla.top\/ba-logo",
                             "icon": "https:\/\/favicon.im\/lab.nulla.top"
                         },
                         {
-                            "id": "site-18-23",
+                            "id": "site-18-24",
                             "title": "P站Logo生成",
                             "description": "Pornhub 风格 logo 生成",
                             "url": "https:\/\/www.logoly.pro\/",
                             "icon": "https:\/\/favicon.im\/www.logoly.pro"
                         },
                         {
-                            "id": "site-18-24",
+                            "id": "site-18-25",
                             "title": "哄哄模拟器",
                             "description": "让 TA 原谅你",
                             "url": "https:\/\/hong.greatdk.com\/",
                             "icon": "https:\/\/favicon.im\/hong.greatdk.com"
                         },
                         {
-                            "id": "site-18-25",
+                            "id": "site-18-26",
                             "title": "游戏地图博物馆",
                             "description": "浏览不同游戏中的地图",
                             "url": "https:\/\/noclip.website\/",
