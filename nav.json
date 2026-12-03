@@ -859,31 +859,45 @@
                         },
                         {
                             "id": "site-3-17",
+                            "title": "食物营养查询",
+                            "description": "食物营养成分查询",
+                            "url": "https:\/\/www.foodwake.cn\/",
+                            "icon": "https:\/\/favicon.im\/foodwake.cn"
+                        },
+                        {
+                            "id": "site-3-18",
                             "title": "Versus",
                             "description": "万物皆可对比",
                             "url": "https:\/\/versus.com\/cn",
                             "icon": "https:\/\/favicon.im\/versus.com"
                         },
                         {
-                            "id": "site-3-18",
+                            "id": "site-3-19",
                             "title": "Shodan",
                             "description": "Shodan",
                             "url": "https:\/\/www.shodan.io\/",
                             "icon": "https:\/\/favicon.im\/www.shodan.io"
                         },
                         {
-                            "id": "site-3-19",
+                            "id": "site-3-20",
                             "title": "钟馗之眼",
                             "description": "ZoomEye",
                             "url": "https:\/\/www.zoomeye.org\/",
                             "icon": "https:\/\/favicon.im\/www.zoomeye.org"
                         },
                         {
-                            "id": "site-3-20",
+                            "id": "site-3-21",
                             "title": "探索者小舒",
                             "description": "在多个引擎间切换搜索",
                             "url": "https:\/\/xiaoshuapp.com\/explorer\/",
                             "icon": "https:\/\/favicon.im\/xiaoshuapp.com"
+                        },
+                        {
+                            "id": "site-3-22",
+                            "title": "术语查询",
+                            "description": "不懂的术语，在这里查询",
+                            "url": "http:\/\/www.termonline.cn\/",
+                            "icon": "https:\/\/favicon.im\/termonline.cn"
                         }
                     ]
                 }
@@ -3607,6 +3621,41 @@
                             "description": "OpenClaw 最短上手路径",
                             "url": "https:\/\/clawpath.dev\/",
                             "icon": "https:\/\/favicon.im\/clawpath.dev"
+                        },
+                        {
+                            "id": "site-14-45",
+                            "title": "全历史",
+                            "description": "深入了解历史画廊",
+                            "url": "https:\/\/www.allhistory.com\/",
+                            "icon": "https:\/\/favicon.im\/allhistory.com"
+                        },
+                        {
+                            "id": "site-14-46",
+                            "title": "观沧海",
+                            "description": "地图分享知识",
+                            "url": "https:\/\/ageeye.app.ditushu.com\/",
+                            "icon": "https:\/\/favicon.im\/ageeye.app.ditushu.com"
+                        },
+                        {
+                            "id": "site-14-47",
+                            "title": "古文岛",
+                            "description": "古诗文经典传承",
+                            "url": "https:\/\/www.guwendao.net\/",
+                            "icon": "https:\/\/favicon.im\/guwendao.net"
+                        },
+                        {
+                            "id": "site-14-48",
+                            "title": "考试酷",
+                            "description": "免费的在线学习考试系统",
+                            "url": "https:\/\/www.examcoo.com\/index\/ku",
+                            "icon": "https:\/\/favicon.im\/examcoo.com"
+                        },
+                        {
+                            "id": "site-14-49",
+                            "title": "书格",
+                            "description": "在线古籍图书馆",
+                            "url": "https:\/\/www.shuge.org\/",
+                            "icon": "https:\/\/favicon.im\/shuge.org"
                         }
                     ]
                 }
@@ -3708,160 +3757,167 @@
                         },
                         {
                             "id": "site-15-12",
+                            "title": "Producthunt",
+                            "description": "发现新产品",
+                            "url": "https:\/\/www.producthunt.com\/",
+                            "icon": "https:\/\/favicon.im\/producthunt.com"
+                        },
+                        {
+                            "id": "site-15-13",
                             "title": "免费资源网路社群",
                             "description": "台湾免费资源网络社群",
                             "url": "https:\/\/free.com.tw\/",
                             "icon": "https:\/\/favicon.im\/free.com.tw"
                         },
                         {
-                            "id": "site-15-13",
+                            "id": "site-15-14",
                             "title": "书签地球",
                             "description": "浏览器书签共享平台",
                             "url": "https:\/\/www.bookmarkearth.cn\/",
                             "icon": "https:\/\/favicon.im\/www.bookmarkearth.cn"
                         },
                         {
-                            "id": "site-15-14",
+                            "id": "site-15-15",
                             "title": "wikiHow",
                             "description": "你可以信赖的万事指南",
                             "url": "https:\/\/zh.wikihow.com\/",
                             "icon": "https:\/\/favicon.im\/zh.wikihow.com"
                         },
                         {
-                            "id": "site-15-15",
+                            "id": "site-15-16",
                             "title": "iFixit修理手册",
                             "description": "针对所有物品的修理手册",
                             "url": "https:\/\/zh.ifixit.com\/Guide",
                             "icon": "https:\/\/favicon.im\/zh.ifixit.com"
                         },
                         {
-                            "id": "site-15-16",
+                            "id": "site-15-17",
                             "title": "文武科技柜",
                             "description": "文武科技柜",
                             "url": "https:\/\/www.wangdu.site\/",
                             "icon": "https:\/\/favicon.im\/www.wangdu.site"
                         },
                         {
-                            "id": "site-15-17",
+                            "id": "site-15-18",
                             "title": "面向租客的租房导航",
                             "description": "轻松找到理想住所",
                             "url": "https:\/\/yaxiaozu.ababtools.com\/",
                             "icon": "https:\/\/favicon.im\/yaxiaozu.ababtools.com"
                         },
                         {
-                            "id": "site-15-18",
+                            "id": "site-15-19",
                             "title": "挖站否",
                             "description": "挖掘建站的乐趣",
                             "url": "https:\/\/wzfou.com\/",
                             "icon": "https:\/\/favicon.im\/wzfou.com"
                         },
                         {
-                            "id": "site-15-19",
+                            "id": "site-15-20",
                             "title": "建站百科",
                             "description": "VPS 优惠、便宜 VPS、免费资源等",
                             "url": "https:\/\/www.jzbk.net\/",
                             "icon": "https:\/\/favicon.im\/www.jzbk.net"
                         },
                         {
-                            "id": "site-15-20",
+                            "id": "site-15-21",
                             "title": "主机百科",
                             "description": "VPS 主机信息和主机测评",
                             "url": "https:\/\/zhujiwiki.com\/",
                             "icon": "https:\/\/favicon.im\/zhujiwiki.com"
                         },
                         {
-                            "id": "site-15-21",
+                            "id": "site-15-22",
                             "title": "XTROJAN黑科技",
                             "description": "科学上网学习",
                             "url": "https:\/\/xtrojan.net\/",
                             "icon": "https:\/\/favicon.im\/xtrojan.net"
                         },
                         {
-                            "id": "site-15-22",
+                            "id": "site-15-23",
                             "title": "GitHub中文社区",
                             "description": "GitHub 中文社区",
                             "url": "https:\/\/github-cn.com\/",
                             "icon": "https:\/\/favicon.im\/github-cn.com"
                         },
                         {
-                            "id": "site-15-23",
+                            "id": "site-15-24",
                             "title": "HelloGitHub",
                             "description": "分享 GitHub 上有趣、入门级的开源项目",
                             "url": "https:\/\/hellogithub.com\/",
                             "icon": "https:\/\/favicon.im\/hellogithub.com"
                         },
                         {
-                            "id": "site-15-24",
+                            "id": "site-15-25",
                             "title": "TopBook",
                             "description": "高效生活视频书",
                             "url": "https:\/\/topbook.cc\/",
                             "icon": "https:\/\/favicon.im\/topbook.cc"
                         },
                         {
-                            "id": "site-15-25",
+                            "id": "site-15-26",
                             "title": "异次元软件世界",
                             "description": "高质量软件分享",
                             "url": "https:\/\/www.iplaysoft.com\/",
                             "icon": "https:\/\/favicon.im\/www.iplaysoft.com"
                         },
                         {
-                            "id": "site-15-26",
+                            "id": "site-15-27",
                             "title": "偷懒爱好者周刊",
                             "description": "偷懒爱好者周刊",
                             "url": "https:\/\/echosoar.github.io\/weekly\/",
                             "icon": "https:\/\/favicon.im\/echosoar.github.io"
                         },
                         {
-                            "id": "site-15-27",
+                            "id": "site-15-28",
                             "title": "科技爱好者周刊 ",
                             "description": "科技爱好者周刊",
                             "url": "https:\/\/www.ruanyifeng.com\/blog\/weekly\/",
                             "icon": "https:\/\/favicon.im\/www.ruanyifeng.com"
                         },
                         {
-                            "id": "site-15-28",
+                            "id": "site-15-29",
                             "title": "Github 严选周刊",
                             "description": "每周精选一个高质量开源项目，深度解析其价值与应用场景",
                             "url": "https:\/\/github-cn.com\/weekly",
                             "icon": "https:\/\/favicon.im\/github-cn.com"
                         },
                         {
-                            "id": "site-15-29",
+                            "id": "site-15-30",
                             "title": "每周科技补全",
                             "description": "玄离 199 的每周科技补全",
                             "url": "https:\/\/xuanli199.github.io\/weekly\/",
                             "icon": "https:\/\/favicon.im\/xuanli199.github.io"
                         },
                         {
-                            "id": "site-15-30",
+                            "id": "site-15-31",
                             "title": "奇趣周刊",
                             "description": "奇趣周刊",
                             "url": "https:\/\/zishu.me\/weekly",
                             "icon": "https:\/\/favicon.im\/zishu.me"
                         },
                         {
-                            "id": "site-15-31",
+                            "id": "site-15-32",
                             "title": "技术周刊精选列表",
                             "description": "优质精选技术周刊、日刊、月刊，高质量信息流",
                             "url": "https:\/\/i.pixcat.cn\/ji-shu-zhou-kan-jing-xuan-lie-biao",
                             "icon": "https:\/\/favicon.im\/i.pixcat.cn"
                         },
                         {
-                            "id": "site-15-32",
+                            "id": "site-15-33",
                             "title": "1000UserGuide",
                             "description": "找到 1000 个种子用户",
                             "url": "https:\/\/r.pixcat.cn\/naxiaoduo\/1000UserGuide",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-15-33",
+                            "id": "site-15-34",
                             "title": "平替好物清单",
                             "description": "工厂源头或小微品牌生产的口碑平替好物",
                             "url": "https:\/\/r.pixcat.cn\/leonlucc\/awesome-alternative",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-15-34",
+                            "id": "site-15-35",
                             "title": "Awesome",
                             "description": "Awesome",
                             "url": "https:\/\/r.pixcat.cn\/sindresorhus\/awesome",
@@ -4247,125 +4303,139 @@
                         },
                         {
                             "id": "site-18-6",
+                            "title": "Staggeringbeauty",
+                            "description": "一个贱萌的减压家伙",
+                            "url": "http:\/\/www.staggeringbeauty.com\/",
+                            "icon": "https:\/\/favicon.im\/staggeringbeauty.com"
+                        },
+                        {
+                            "id": "site-18-7",
                             "title": "Mikutap",
                             "description": "Mikutap",
                             "url": "https:\/\/aidn.jp\/mikutap\/",
                             "icon": "https:\/\/favicon.im\/aidn.jp"
                         },
                         {
-                            "id": "site-18-7",
+                            "id": "site-18-8",
                             "title": "月球地图",
                             "description": "嫦娥二号 7 米分辨率全月图",
                             "url": "https:\/\/ce2.greensea.org\/",
                             "icon": "https:\/\/favicon.im\/ce2.greensea.org"
                         },
                         {
-                            "id": "site-18-8",
+                            "id": "site-18-9",
                             "title": "全球高清实况摄像头",
                             "description": "全球各地实况摄像头画面",
                             "url": "https:\/\/www.skylinewebcams.com\/",
                             "icon": "https:\/\/favicon.im\/www.skylinewebcams.com"
                         },
                         {
-                            "id": "site-18-9",
+                            "id": "site-18-10",
                             "title": "景区实时摄像头",
                             "description": "24 小时中国景区的实时摄像头画面",
                             "url": "https:\/\/livechina.cctv.com\/zhibo",
                             "icon": "https:\/\/favicon.im\/livechina.cctv.com"
                         },
                         {
-                            "id": "site-18-10",
+                            "id": "site-18-11",
                             "title": "世界各地动物园直播",
                             "description": "世界各地动物公园直播",
                             "url": "https:\/\/www.explore.org\/livecams",
                             "icon": "https:\/\/favicon.im\/www.explore.org"
                         },
                         {
-                            "id": "site-18-11",
+                            "id": "site-18-12",
                             "title": "网页版操作系统",
                             "description": "在网页中高仿、实际运行、架空模拟的操作系统",
                             "url": "https:\/\/i.pixcat.cn\/wang-ye-ban-de-cao-zuo-xi-tong",
                             "icon": "https:\/\/favicon.im\/i.pixcat.cn"
                         },
                         {
-                            "id": "site-18-12",
+                            "id": "site-18-13",
                             "title": "语音维基",
                             "description": "不同游戏中的角色语音",
                             "url": "https:\/\/voicewiki.cn\/wiki\/",
                             "icon": "https:\/\/favicon.im\/voicewiki.cn"
                         },
                         {
-                            "id": "site-18-13",
+                            "id": "site-18-14",
+                            "title": "纪妖",
+                            "description": "中国妖怪百集",
+                            "url": "https:\/\/www.cbaigui.com\/",
+                            "icon": "https:\/\/favicon.im\/cbaigui.com"
+                        },
+                        {
+                            "id": "site-18-15",
                             "title": "骂人宝典",
                             "description": "骂人宝典，祖安语录",
                             "url": "https:\/\/caonima.de\/",
                             "icon": "https:\/\/favicon.im\/caonima.de"
                         },
                         {
-                            "id": "site-18-14",
+                            "id": "site-18-16",
                             "title": "流量消失器",
                             "description": "快速消耗流量卡套餐或目标服务器的流量",
                             "url": "https:\/\/shua.leyz.top\/",
                             "icon": "https:\/\/favicon.im\/shua.leyz.top"
                         },
                         {
-                            "id": "site-18-15",
+                            "id": "site-18-17",
                             "title": "万物皆可旋转",
                             "description": "万物皆可旋转",
                             "url": "https:\/\/bugteas.github.io\/nugget_speens_h5\/index.html",
                             "icon": "https:\/\/favicon.im\/bugteas.github.io"
                         },
                         {
-                            "id": "site-18-16",
+                            "id": "site-18-18",
                             "title": "真实地址生成器",
                             "description": "Real Address Generator",
                             "url": "https:\/\/realaddress.fuyiran.com\/",
                             "icon": "https:\/\/favicon.im\/realaddress.fuyiran.com"
                         },
                         {
-                            "id": "site-18-17",
+                            "id": "site-18-19",
                             "title": "工作时长排行榜",
                             "description": "互联网公司工作时长排行榜",
                             "url": "https:\/\/duibiao.info\/post\/4211",
                             "icon": "https:\/\/favicon.im\/duibiao.info"
                         },
                         {
-                            "id": "site-18-18",
+                            "id": "site-18-20",
                             "title": "AI人生重开手帐",
                             "description": "人生重开模拟器 AI 版本",
                             "url": "https:\/\/re.maa-ai.com\/",
                             "icon": "https:\/\/favicon.im\/re.maa-ai.com"
                         },
                         {
-                            "id": "site-18-19",
+                            "id": "site-18-21",
                             "title": "AI人生引擎",
                             "description": "在任何世界成为你想成为的任何事物",
                             "url": "https:\/\/ailifeengine.zeabur.app\/",
                             "icon": "https:\/\/favicon.im\/ailifeengine.zeabur.app"
                         },
                         {
-                            "id": "site-18-20",
+                            "id": "site-18-22",
                             "title": "蔚蓝档案标题生成器",
                             "description": "蔚蓝档案标题生成器",
                             "url": "https:\/\/lab.nulla.top\/ba-logo",
                             "icon": "https:\/\/favicon.im\/lab.nulla.top"
                         },
                         {
-                            "id": "site-18-21",
+                            "id": "site-18-23",
                             "title": "P站Logo生成",
                             "description": "Pornhub 风格 logo 生成",
                             "url": "https:\/\/www.logoly.pro\/",
                             "icon": "https:\/\/favicon.im\/www.logoly.pro"
                         },
                         {
-                            "id": "site-18-23",
+                            "id": "site-18-24",
                             "title": "哄哄模拟器",
                             "description": "让 TA 原谅你",
                             "url": "https:\/\/hong.greatdk.com\/",
                             "icon": "https:\/\/favicon.im\/hong.greatdk.com"
                         },
                         {
-                            "id": "site-18-24",
+                            "id": "site-18-25",
                             "title": "游戏地图博物馆",
                             "description": "浏览不同游戏中的地图",
                             "url": "https:\/\/noclip.website\/",
