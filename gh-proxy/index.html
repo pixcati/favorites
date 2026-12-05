@@ -37,6 +37,7 @@
 			margin: 0;
 			padding: 0;
 			box-sizing: border-box;
+			-webkit-tap-highlight-color: transparent;
 		}
 
 		body {
@@ -309,6 +310,7 @@
 			align-items: center;
 			justify-content: flex-end;
 			gap: 0.5rem;
+			cursor: pointer;
 			margin-bottom: 1.25rem;
 		}
 
@@ -1852,6 +1854,13 @@
 		jsdelivrModeBtn.addEventListener('click', function () {
 			if (isTesting) { nodesStatusEl.textContent = '测速进行中，请先停止测速再切换模式'; return; }
 			setJsdelivrMode(!jsdelivrMode);
+		});
+		document.querySelectorAll('.mode-row').forEach(function (row) {
+			row.addEventListener('click', function (e) {
+				if (e.target.closest('.mode-switch')) return;
+				var btn = row.querySelector('.mode-switch');
+				if (btn) btn.click();
+			});
 		});
 		function toPurgePath(v) {
 			var jsd = toJsdPath(v);
