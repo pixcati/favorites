@@ -1966,6 +1966,14 @@
 			purgeSectionEl.hidden = false;
 			fillPurgeInput(false);
 		}
+		var repoParam = '';
+		try { repoParam = new URLSearchParams(location.search).get('repo') || ''; } catch (e) {}
+		repoParam = repoParam.trim();
+		if (repoParam) {
+			setReleaseMode(true);
+			input.value = repoParam;
+			form.requestSubmit();
+		}
 	</script>
 </body>
 </html>
