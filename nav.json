@@ -831,69 +831,76 @@
                         },
                         {
                             "id": "site-3-13",
+                            "title": "玩转电报",
+                            "description": "Telegram 频道、群组与机器人导航，支持搜索发现",
+                            "url": "https:\/\/ambiguoushe.win\/",
+                            "icon": "https:\/\/favicon.im\/ambiguoushe.win"
+                        },
+                        {
+                            "id": "site-3-14",
                             "title": "Github项目搜索",
                             "description": "更好用的 GitHub 搜索引擎",
                             "url": "https:\/\/gitcn.org\/search",
                             "icon": "https:\/\/favicon.im\/gitcn.org"
                         },
                         {
-                            "id": "site-3-14",
+                            "id": "site-3-15",
                             "title": "Linux命令查询",
                             "description": "600+ linux 命令的使用说明与示例",
                             "url": "https:\/\/wangchujiang.com\/linux-command\/",
                             "icon": "https:\/\/favicon.im\/wangchujiang.com"
                         },
                         {
-                            "id": "site-3-15",
+                            "id": "site-3-16",
                             "title": "虫部落学术搜索",
                             "description": "使用多个学术搜索引擎搜索内容",
                             "url": "https:\/\/scholar.chongbuluo.com\/",
                             "icon": "https:\/\/favicon.im\/scholar.chongbuluo.com"
                         },
                         {
-                            "id": "site-3-16",
+                            "id": "site-3-17",
                             "title": "术语查询",
                             "description": "查询各领域专业术语",
                             "url": "http:\/\/www.termonline.cn\/",
                             "icon": "https:\/\/favicon.im\/termonline.cn"
                         },
                         {
-                            "id": "site-3-17",
+                            "id": "site-3-18",
                             "title": "医药信息查询",
                             "description": "中国医药信息查询平台",
                             "url": "https:\/\/www.dayi.org.cn\/",
                             "icon": "https:\/\/favicon.im\/www.dayi.org.cn"
                         },
                         {
-                            "id": "site-3-18",
+                            "id": "site-3-19",
                             "title": "食物营养查询",
                             "description": "食物营养成分与科学食疗方案",
                             "url": "https:\/\/www.foodwake.cn\/",
                             "icon": "https:\/\/favicon.im\/foodwake.cn"
                         },
                         {
-                            "id": "site-3-19",
+                            "id": "site-3-20",
                             "title": "Versus",
                             "description": "万物皆可对比",
                             "url": "https:\/\/versus.com\/cn",
                             "icon": "https:\/\/favicon.im\/versus.com"
                         },
                         {
-                            "id": "site-3-20",
+                            "id": "site-3-21",
                             "title": "Shodan",
                             "description": "Shodan",
                             "url": "https:\/\/www.shodan.io\/",
                             "icon": "https:\/\/favicon.im\/www.shodan.io"
                         },
                         {
-                            "id": "site-3-21",
+                            "id": "site-3-22",
                             "title": "钟馗之眼",
                             "description": "ZoomEye",
                             "url": "https:\/\/www.zoomeye.org\/",
                             "icon": "https:\/\/favicon.im\/www.zoomeye.org"
                         },
                         {
-                            "id": "site-3-22",
+                            "id": "site-3-23",
                             "title": "探索者小舒",
                             "description": "在多个引擎间切换搜索",
                             "url": "https:\/\/xiaoshuapp.com\/explorer\/",
