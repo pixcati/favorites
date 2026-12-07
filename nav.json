@@ -1973,7 +1973,7 @@
                         {
                             "id": "site-7-38",
                             "title": "APKUpdater",
-                            "description": "为已装应用找更新，聚合 APKMirror、Aptoide、F-Droid、IzzyOnDroid、APKPure、GitHub、GitLab 与 Google Play",
+                            "description": "为已装应用找更新，聚合 APKMirror、GitHub、APKPure、Aptoide、F-Droid、IzzyOnDroid、GitLab 与 Google Play",
                             "url": "https:\/\/github.com\/rumboalla\/apkupdater",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
