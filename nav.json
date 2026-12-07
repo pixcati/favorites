@@ -1937,69 +1937,83 @@
                         },
                         {
                             "id": "site-7-33",
-                            "title": "OpenAPK",
-                            "description": "安卓开源应用 APK 下载",
-                            "url": "https:\/\/www.openapk.net\/zh\/",
-                            "icon": "https:\/\/favicon.im\/www.openapk.net"
-                        },
-                        {
-                            "id": "site-7-34",
                             "title": "LITEAPKS",
                             "description": "国外安卓破解软件游戏站",
                             "url": "https:\/\/liteapks.com\/",
                             "icon": "https:\/\/favicon.im\/liteapks.com"
                         },
                         {
-                            "id": "site-7-35",
+                            "id": "site-7-34",
                             "title": "Modyolo",
                             "description": "安卓应用修改、去广告版等",
                             "url": "https:\/\/modyolo.com\/",
                             "icon": "https:\/\/favicon.im\/modyolo.com"
                         },
                         {
-                            "id": "site-7-36",
+                            "id": "site-7-35",
                             "title": "5-Play",
                             "description": "国外安卓破解软件游戏站",
                             "url": "https:\/\/5play.org\/",
                             "icon": "https:\/\/favicon.im\/5play.org"
                         },
                         {
+                            "id": "site-7-36",
+                            "title": "OpenAPK",
+                            "description": "安卓开源应用 APK 下载",
+                            "url": "https:\/\/www.openapk.net\/zh\/",
+                            "icon": "https:\/\/favicon.im\/www.openapk.net"
+                        },
+                        {
                             "id": "site-7-37",
+                            "title": "Trove",
+                            "description": "开源多源应用商店，聚合小米、 vivo、OPPO、 华为、荣耀、三星、应用宝、酷安、 F-Droid 等来源",
+                            "url": "https:\/\/github.com\/BeiChen-CN\/Trove",
+                            "icon": "https:\/\/favicon.im\/github.com"
+                        },
+                        {
+                            "id": "site-7-38",
+                            "title": "APKUpdater",
+                            "description": "为已装应用找更新，聚合 APKMirror、Aptoide、F-Droid、IzzyOnDroid、APKPure、GitHub、GitLab 与 Google Play",
+                            "url": "https:\/\/github.com\/rumboalla\/apkupdater",
+                            "icon": "https:\/\/favicon.im\/github.com"
+                        },
+                        {
+                            "id": "site-7-39",
                             "title": "火绒应用商店",
                             "description": "Windows 软件商店，联想与火绒联合出品",
                             "url": "https:\/\/www.huorong.cn\/app_store.html",
                             "icon": "https:\/\/favicon.im\/www.huorong.cn"
                         },
                         {
-                            "id": "site-7-38",
+                            "id": "site-7-40",
                             "title": "星火应用商店",
                             "description": "Linux 软件商店，适用于 Debian 系",
                             "url": "https:\/\/spark-app.store\/",
                             "icon": "https:\/\/favicon.im\/spark-app.store"
                         },
                         {
-                            "id": "site-7-39",
+                            "id": "site-7-41",
                             "title": "iStore",
                             "description": "一个 Openwrt 软件商店，适用于 x86_64 和 arm64 设备",
                             "url": "https:\/\/github.com\/linkease\/istore",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-7-40",
+                            "id": "site-7-42",
                             "title": "异次元软件世界",
                             "description": "高质量软件图文",
                             "url": "https:\/\/www.iplaysoft.com\/",
                             "icon": "https:\/\/favicon.im\/www.iplaysoft.com"
                         },
                         {
-                            "id": "site-7-41",
+                            "id": "site-7-43",
                             "title": "截图神器",
                             "description": "PixXin 支持截取动图、贴图、长截图、OCR 等功能",
                             "url": "https:\/\/pixpinapp.com\/",
                             "icon": "https:\/\/favicon.im\/pixpinapp.com"
                         },
                         {
-                            "id": "site-7-42",
+                            "id": "site-7-44",
                             "title": "QQ微信防撤回",
                             "description": "PC 微信 QQ 防撤回补丁",
                             "url": "https:\/\/github.com\/huiyadanli\/RevokeMsgPatcher\/wiki",
