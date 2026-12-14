@@ -1153,76 +1153,83 @@
                         },
                         {
                             "id": "site-4-33",
+                            "title": "nanoMuse",
+                            "description": "跨设备个人 Agent，关应用持续工作，不可逆操作先询问",
+                            "url": "https:\/\/github.com\/nano-muse\/nanoMuse",
+                            "icon": "https:\/\/favicon.im\/github.com"
+                        },
+                        {
+                            "id": "site-4-34",
                             "title": "DeepSeek Harness",
                             "description": "共探智能上限",
                             "url": "https:\/\/www.deepseek.com\/harness\/",
                             "icon": "https:\/\/favicon.im\/www.deepseek.com"
                         },
                         {
-                            "id": "site-4-34",
+                            "id": "site-4-35",
                             "title": "Hermes Agent",
                             "description": "与你一同成长的智能体",
                             "url": "https:\/\/github.com\/NousResearch\/hermes-agent",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-4-35",
+                            "id": "site-4-36",
                             "title": "Pi",
                             "description": "极简可扩展的编程 Agent，支持扩展、技能与主题",
                             "url": "https:\/\/github.com\/earendil-works\/pi",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-4-36",
+                            "id": "site-4-37",
                             "title": "ClawPulse",
                             "description": "AI Agent 项目项目收集汇总",
                             "url": "https:\/\/www.clawpulse.net\/",
                             "icon": "https:\/\/favicon.im\/www.clawpulse.net"
                         },
                         {
-                            "id": "site-4-37",
+                            "id": "site-4-38",
                             "title": "GitHubDaily",
                             "description": "分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯",
                             "url": "https:\/\/r.pixcat.cn\/GitHubDaily\/GitHubDaily",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-4-38",
+                            "id": "site-4-39",
                             "title": "GitHub 排行榜",
                             "description": "探索最受欢迎的开源项目",
                             "url": "https:\/\/gitcn.org\/top",
                             "icon": "https:\/\/favicon.im\/gitcn.org"
                         },
                         {
-                            "id": "site-4-39",
+                            "id": "site-4-40",
                             "title": "独立开发者项目列表",
                             "description": "中国独立开发者项目列表",
                             "url": "https:\/\/r.pixcat.cn\/1c7\/chinese-independent-developer",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-4-40",
+                            "id": "site-4-41",
                             "title": "Awesome GitHub Repo",
                             "description": "收集整理 GitHub 上高质量、有趣的开源项目",
                             "url": "https:\/\/r.pixcat.cn\/Wechat-ggGitHub\/Awesome-GitHub-Repo",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-4-41",
+                            "id": "site-4-42",
                             "title": "Awesome Shell",
                             "description": "命令行框架、工具包、指南、小玩意合集",
                             "url": "https:\/\/r.pixcat.cn\/alebcay\/awesome-shell\/README_ZH-CN.md",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-4-42",
+                            "id": "site-4-43",
                             "title": "SkillHub",
                             "description": "腾讯 SkillHub，专为中国用户优化的 Skills 社区",
                             "url": "https:\/\/skillhub.cn\/",
                             "icon": "https:\/\/favicon.im\/skillhub.cn"
                         },
                         {
-                            "id": "site-4-43",
+                            "id": "site-4-44",
                             "title": "Agent Skills 榜单",
                             "description": "最佳智能体技能榜单，综合参考多个平台的数据",
                             "url": "https:\/\/linkly.ai\/zh\/skills",
