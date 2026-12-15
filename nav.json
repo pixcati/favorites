@@ -2777,20 +2777,27 @@
                         },
                         {
                             "id": "site-9-50",
+                            "title": "Reims-Go",
+                            "description": "在 Windows 上运行带显卡硬件加速的 macOS 虚拟机，镜像直连 Apple 官方拉取",
+                            "url": "https:\/\/github.com\/Nwflower\/reims-go",
+                            "icon": "https:\/\/favicon.im\/github.com"
+                        },
+                        {
+                            "id": "site-9-51",
                             "title": "WinBoat",
                             "description": "在 Linux 上运行 Windows 应用，实现无缝集成",
                             "url": "https:\/\/www.winboat.app\/",
                             "icon": "https:\/\/favicon.im\/www.winboat.app"
                         },
                         {
-                            "id": "site-9-51",
+                            "id": "site-9-52",
                             "title": "Waydroid",
                             "description": "在 Linux 系统上启动安卓系统",
                             "url": "https:\/\/waydro.id\/",
                             "icon": "https:\/\/favicon.im\/waydro.id"
                         },
                         {
-                            "id": "site-9-52",
+                            "id": "site-9-53",
                             "title": "redroid",
                             "description": "基于 KVM-QENU，在 docker 中运行安卓系统、云手机",
                             "url": "https:\/\/github.com\/remote-android\/redroid-doc\/",
