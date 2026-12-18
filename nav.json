@@ -1013,24 +1013,24 @@
                         },
                         {
                             "id": "site-4-13",
+                            "title": "FindPing",
+                            "description": "全球 VPS 节点测速，查看电信、联通、移动三网延迟与回程线路",
+                            "url": "https:\/\/www.findping.com\/",
+                            "icon": "https:\/\/favicon.im\/www.findping.com"
+                        },
+                        {
+                            "id": "site-4-14",
                             "title": "魔改版宝塔面板",
                             "description": "去除验证码关闭活动推荐等",
                             "url": "https:\/\/www.hostcli.com\/",
                             "icon": "https:\/\/favicon.im\/www.hostcli.com"
                         },
                         {
-                            "id": "site-4-14",
+                            "id": "site-4-15",
                             "title": "高仿宝塔面板",
                             "description": "根据宝塔 UI 重构的面板",
                             "url": "https:\/\/github.com\/midoks\/mdserver-web",
                             "icon": "https:\/\/favicon.im\/github.com"
-                        },
-                        {
-                            "id": "site-4-15",
-                            "title": "性价比VPS方案",
-                            "description": "Cheap VPS Box",
-                            "url": "https:\/\/cheapvpsbox.com\/",
-                            "icon": "https:\/\/favicon.im\/cheapvpsbox.com"
                         },
                         {
                             "id": "site-4-16",
