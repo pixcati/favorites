@@ -2007,48 +2007,55 @@
                         },
                         {
                             "id": "site-7-39",
+                            "title": "Komi Store",
+                            "description": "开源跨平台应用商店，聚合 GitHub、Codeberg、Forgejo 等来源的软件发布，一键安装与更新",
+                            "url": "https:\/\/github.com\/komi-store\/komi-store",
+                            "icon": "https:\/\/favicon.im\/github.com"
+                        },
+                        {
+                            "id": "site-7-40",
                             "title": "APKUpdater",
                             "description": "为已装应用找更新，聚合 APKMirror、GitHub、APKPure、Aptoide、F-Droid、IzzyOnDroid、GitLab 与 Google Play",
                             "url": "https:\/\/github.com\/rumboalla\/apkupdater",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-7-40",
+                            "id": "site-7-41",
                             "title": "火绒应用商店",
                             "description": "Windows 软件商店，联想与火绒联合出品",
                             "url": "https:\/\/www.huorong.cn\/app_store.html",
                             "icon": "https:\/\/favicon.im\/www.huorong.cn"
                         },
                         {
-                            "id": "site-7-41",
+                            "id": "site-7-42",
                             "title": "星火应用商店",
                             "description": "Linux 软件商店，适用于 Debian 系",
                             "url": "https:\/\/spark-app.store\/",
                             "icon": "https:\/\/favicon.im\/spark-app.store"
                         },
                         {
-                            "id": "site-7-42",
+                            "id": "site-7-43",
                             "title": "iStore",
                             "description": "一个 Openwrt 软件商店，适用于 x86_64 和 arm64 设备",
                             "url": "https:\/\/github.com\/linkease\/istore",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-7-43",
+                            "id": "site-7-44",
                             "title": "异次元软件世界",
                             "description": "高质量软件图文",
                             "url": "https:\/\/www.iplaysoft.com\/",
                             "icon": "https:\/\/favicon.im\/www.iplaysoft.com"
                         },
                         {
-                            "id": "site-7-44",
+                            "id": "site-7-45",
                             "title": "截图神器",
                             "description": "PixXin 支持截取动图、贴图、长截图、OCR 等功能",
                             "url": "https:\/\/pixpinapp.com\/",
                             "icon": "https:\/\/favicon.im\/pixpinapp.com"
                         },
                         {
-                            "id": "site-7-45",
+                            "id": "site-7-46",
                             "title": "QQ微信防撤回",
                             "description": "PC 微信 QQ 防撤回补丁",
                             "url": "https:\/\/github.com\/huiyadanli\/RevokeMsgPatcher\/wiki",
