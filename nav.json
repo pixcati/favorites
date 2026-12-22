@@ -2007,16 +2007,16 @@
                         },
                         {
                             "id": "site-7-39",
-                            "title": "Komi Store",
-                            "description": "开源跨平台应用商店，聚合 GitHub、Codeberg、Forgejo 等来源的软件发布，一键安装与更新",
-                            "url": "https:\/\/github.com\/komi-store\/komi-store",
+                            "title": "APKUpdater",
+                            "description": "为已装应用找更新，聚合 APKMirror、GitHub、APKPure、Aptoide、F-Droid、IzzyOnDroid、GitLab 与 Google Play",
+                            "url": "https:\/\/github.com\/rumboalla\/apkupdater",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
                             "id": "site-7-40",
-                            "title": "APKUpdater",
-                            "description": "为已装应用找更新，聚合 APKMirror、GitHub、APKPure、Aptoide、F-Droid、IzzyOnDroid、GitLab 与 Google Play",
-                            "url": "https:\/\/github.com\/rumboalla\/apkupdater",
+                            "title": "Komi Store",
+                            "description": "开源跨平台应用商店，聚合 GitHub、Codeberg、Forgejo 等来源的软件发布，一键安装与更新",
+                            "url": "https:\/\/github.com\/komi-store\/komi-store",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
