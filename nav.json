@@ -1832,31 +1832,31 @@
                         },
                         {
                             "id": "site-7-14",
-                            "title": "旧版本安卓软件库",
-                            "description": "安卓 4.4~5.1 软件收集站",
-                            "url": "https:\/\/pfandroidapps.lovestoblog.com\/",
-                            "icon": "https:\/\/favicon.im\/pfandroidapps.lovestoblog.com"
-                        },
-                        {
-                            "id": "site-7-15",
                             "title": "小羿的软件商店",
                             "description": "经过精心筛选与验证的各类实用软件",
                             "url": "https:\/\/xiaoyi.vc\/win-app",
                             "icon": "https:\/\/favicon.im\/xiaoyi.vc"
                         },
                         {
-                            "id": "site-7-16",
+                            "id": "site-7-15",
                             "title": "雨夜回廊的软件推荐",
                             "description": "优质的软件推荐列表",
                             "url": "https:\/\/myql.eu.org\/article\/Software",
                             "icon": "https:\/\/favicon.im\/myql.eu.org"
                         },
                         {
-                            "id": "site-7-17",
+                            "id": "site-7-16",
                             "title": "二次寒树的书签",
                             "description": "优质的软件、工具推荐列表",
                             "url": "https:\/\/web.echs.top\/links\/",
                             "icon": "https:\/\/favicon.im\/web.echs.top"
+                        },
+                        {
+                            "id": "site-7-17",
+                            "title": "旧版本安卓软件库",
+                            "description": "安卓 4.4~5.1 软件收集站",
+                            "url": "https:\/\/pfandroidapps.lovestoblog.com\/",
+                            "icon": "https:\/\/favicon.im\/pfandroidapps.lovestoblog.com"
                         },
                         {
                             "id": "site-7-18",
