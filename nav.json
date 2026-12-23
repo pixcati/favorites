@@ -2105,31 +2105,31 @@
                         },
                         {
                             "id": "site-8-3",
-                            "title": "SearchGal 旮旯聚搜",
-                            "description": "聚合搜索多个 Galgame 资源平台，标注免登录与访问条件",
-                            "url": "https:\/\/www.searchgal.top\/",
-                            "icon": "https:\/\/favicon.im\/www.searchgal.top"
-                        },
-                        {
-                            "id": "site-8-4",
                             "title": "云游戏平台合集",
                             "description": "汇总了云游戏平台",
                             "url": "https:\/\/www.207788.xyz\/55.html",
                             "icon": "https:\/\/favicon.im\/www.207788.xyz"
                         },
                         {
-                            "id": "site-8-5",
+                            "id": "site-8-4",
                             "title": "资源避难所 ",
                             "description": "PC 游戏、模拟器资源下载",
                             "url": "https:\/\/www.flysheep6.com\/",
                             "icon": "https:\/\/favicon.im\/www.flysheep6.com"
                         },
                         {
-                            "id": "site-8-6",
+                            "id": "site-8-5",
                             "title": "GBTGAME",
                             "description": "GBTGAME 官方网盘",
                             "url": "https:\/\/pan.gbtgame.me\/",
                             "icon": "https:\/\/favicon.im\/pan.gbtgame.me"
+                        },
+                        {
+                            "id": "site-8-6",
+                            "title": "SearchGal",
+                            "description": "聚合搜索多个 Galgame 资源平台，标注免登录与访问条件",
+                            "url": "https:\/\/www.searchgal.top\/",
+                            "icon": "https:\/\/favicon.im\/www.searchgal.top"
                         },
                         {
                             "id": "site-8-7",
