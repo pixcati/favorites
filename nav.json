@@ -950,24 +950,24 @@
                         },
                         {
                             "id": "site-4-3",
+                            "title": "Token 价格对比",
+                            "description": "AI 大模型 Token 价格对比，追踪多渠道涨降价",
+                            "url": "https:\/\/tokenkoi.4tmr.com\/drops",
+                            "icon": "https:\/\/favicon.im\/tokenkoi.4tmr.com"
+                        },
+                        {
+                            "id": "site-4-4",
                             "title": "FindPing",
                             "description": "全球 VPS 节点测速，查看电信、联通、移动三网延迟与回程线路",
                             "url": "https:\/\/www.findping.com\/",
                             "icon": "https:\/\/favicon.im\/www.findping.com"
                         },
                         {
-                            "id": "site-4-4",
+                            "id": "site-4-5",
                             "title": "IndiePerks",
                             "description": "云服务免费额度与独立开发者优惠清单，标注核验日期",
                             "url": "https:\/\/indieperks.dev\/zh\/",
                             "icon": "https:\/\/favicon.im\/indieperks.dev"
-                        },
-                        {
-                            "id": "site-4-5",
-                            "title": "Token 价格对比",
-                            "description": "AI 大模型 Token 价格对比，追踪多渠道涨降价",
-                            "url": "https:\/\/tokenkoi.4tmr.com\/drops",
-                            "icon": "https:\/\/favicon.im\/tokenkoi.4tmr.com"
                         },
                         {
                             "id": "site-4-6",
