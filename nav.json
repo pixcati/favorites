@@ -2070,13 +2070,20 @@
                         },
                         {
                             "id": "site-7-46",
+                            "title": "投屏工具汇总",
+                            "description": "开源免费的手机、电脑与电视投屏及游戏串流工具收集汇总",
+                            "url": "https:\/\/i.pixcat.cn\/tou-ping-gong-ju",
+                            "icon": "https:\/\/favicon.im\/i.pixcat.cn"
+                        },
+                        {
+                            "id": "site-7-47",
                             "title": "截图神器",
                             "description": "PixXin 支持截取动图、贴图、长截图、OCR 等功能",
                             "url": "https:\/\/pixpinapp.com\/",
                             "icon": "https:\/\/favicon.im\/pixpinapp.com"
                         },
                         {
-                            "id": "site-7-47",
+                            "id": "site-7-48",
                             "title": "QQ微信防撤回",
                             "description": "PC 微信 QQ 防撤回补丁",
                             "url": "https:\/\/github.com\/huiyadanli\/RevokeMsgPatcher\/wiki",
