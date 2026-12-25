@@ -2630,244 +2630,237 @@
                         },
                         {
                             "id": "site-9-21",
-                            "title": "Scrcpy",
-                            "description": "开源的安卓投屏神器，支持多平台",
-                            "url": "https:\/\/github.com\/Genymobile\/scrcpy",
-                            "icon": "https:\/\/favicon.im\/github.com"
-                        },
-                        {
-                            "id": "site-9-22",
                             "title": "晨钟酱",
                             "description": "搞机利器套餐",
                             "url": "https:\/\/www.jamcz.com\/",
                             "icon": "https:\/\/favicon.im\/www.jamcz.com"
                         },
                         {
-                            "id": "site-9-23",
+                            "id": "site-9-22",
                             "title": "梦魇兽",
                             "description": "梦魇兽的个人中心",
                             "url": "https:\/\/nightmare.press\/",
                             "icon": "https:\/\/favicon.im\/nightmare.press"
                         },
                         {
-                            "id": "site-9-24",
+                            "id": "site-9-23",
                             "title": "巨魔 2 ",
                             "description": "通过 TrollStore 免越狱安装 IPA",
                             "url": "https:\/\/www.52pojie.cn\/thread-1862815-1-1.html",
                             "icon": "https:\/\/favicon.im\/www.52pojie.cn"
                         },
                         {
-                            "id": "site-9-25",
+                            "id": "site-9-24",
                             "title": "虫洞",
                             "description": "电脑与手机之捷径",
                             "url": "https:\/\/www.er.run\/",
                             "icon": "https:\/\/favicon.im\/www.er.run"
                         },
                         {
-                            "id": "site-9-26",
+                            "id": "site-9-25",
                             "title": "Tango",
                             "description": "浏览器中管理你的安卓",
                             "url": "https:\/\/app.tangoapp.dev\/",
                             "icon": "https:\/\/favicon.im\/app.tangoapp.dev"
                         },
                         {
-                            "id": "site-9-27",
+                            "id": "site-9-26",
                             "title": "搞机助手",
                             "description": "搞机助手 Win 版",
                             "url": "https:\/\/lsdy.top\/gjzs",
                             "icon": "https:\/\/favicon.im\/lsdy.top"
                         },
                         {
-                            "id": "site-9-28",
+                            "id": "site-9-27",
                             "title": "搞机助手 R",
                             "description": "搞机助手最新重制版",
                             "url": "https:\/\/gjzsr.com\/",
                             "icon": "https:\/\/favicon.im\/gjzsr.com"
                         },
                         {
-                            "id": "site-9-29",
+                            "id": "site-9-28",
                             "title": "爱玩机工具箱",
                             "description": "解锁玩机新姿势",
                             "url": "https:\/\/doc.byyoung.top\/",
                             "icon": "https:\/\/favicon.im\/doc.byyoung.top"
                         },
                         {
-                            "id": "site-9-30",
+                            "id": "site-9-29",
                             "title": "Shizuku",
                             "description": "让你的应用直接使用系统 API",
                             "url": "https:\/\/shizuku.rikka.app\/zh-hans\/",
                             "icon": "https:\/\/favicon.im\/shizuku.rikka.app"
                         },
                         {
-                            "id": "site-9-31",
+                            "id": "site-9-30",
                             "title": "Awesome-Shizuku",
                             "description": "挖掘 Shizuku 的可玩性",
                             "url": "https:\/\/r.pixcat.cn\/timschneeb\/awesome-shizuku\/README_cn.md",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-32",
+                            "id": "site-9-31",
                             "title": "Dhizuku",
                             "description": "分享设备所有者权限给其余应用",
                             "url": "https:\/\/github.com\/iamr0s\/Dhizuku",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-33",
+                            "id": "site-9-32",
                             "title": "VMOS Pro",
                             "description": "获取新版本的 VMOS Pro 解锁版",
                             "url": "https:\/\/423down.lanzouo.com\/b0f1fns7a",
                             "icon": "https:\/\/favicon.im\/423down.lanzouo.com"
                         },
                         {
-                            "id": "site-9-34",
+                            "id": "site-9-33",
                             "title": "两仪",
                             "description": "一个轻量级的安卓容器",
                             "url": "https:\/\/twoyi.app\/zh\/index.html",
                             "icon": "https:\/\/favicon.im\/twoyi.app"
                         },
                         {
-                            "id": "site-9-35",
+                            "id": "site-9-34",
                             "title": "AndVM",
                             "description": "在手机上运行安卓 GSI 虚拟机，支持快照与 Magisk",
                             "url": "https:\/\/www.andvm.cn\/",
                             "icon": "https:\/\/favicon.im\/www.andvm.cn"
                         },
                         {
-                            "id": "site-9-36",
+                            "id": "site-9-35",
                             "title": "小小容器",
                             "description": "给所有安卓 arm64 设备的 PC 应用引擎",
                             "url": "https:\/\/github.com\/Cateners\/tiny_computer",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-37",
+                            "id": "site-9-36",
                             "title": "虚拟电脑",
                             "description": "安卓手机秒变 Linux 桌面电脑",
                             "url": "http:\/\/124.221.123.125\/cn\/",
                             "icon": "https:\/\/favicon.im\/124.221.123.125"
                         },
                         {
-                            "id": "site-9-38",
+                            "id": "site-9-37",
                             "title": "DroidVM",
                             "description": "安卓上的虚拟机管理器，支持高通 Gunyah、联发科 GenieZone 与 Linux KVM",
                             "url": "https:\/\/github.com\/Droid-VM\/DroidVM",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-39",
+                            "id": "site-9-38",
                             "title": "iDroid",
                             "description": "在安卓上原生运行完整 iOS，无需 Root 或刷机，可安装 ipa 应用",
                             "url": "https:\/\/idroid.run\/",
                             "icon": "https:\/\/favicon.im\/idroid.run"
                         },
                         {
-                            "id": "site-9-40",
+                            "id": "site-9-39",
                             "title": "silike",
                             "description": "在浏览器和安卓上运行 iOS 应用",
                             "url": "https:\/\/silike.app\/zh\/",
                             "icon": "https:\/\/favicon.im\/silike.app"
                         },
                         {
-                            "id": "site-9-41",
+                            "id": "site-9-40",
                             "title": "Termux",
                             "description": "带软件包的终端模拟器",
                             "url": "https:\/\/f-droid.org\/zh_Hans\/packages\/com.termux\/",
                             "icon": "https:\/\/favicon.im\/f-droid.org"
                         },
                         {
-                            "id": "site-9-42",
+                            "id": "site-9-41",
                             "title": "Termux魔改版",
                             "description": "ZeroTermux、uTermux 等版本",
                             "url": "https:\/\/od.ixcmstudio.cn\/repository\/main\/ZeroTermux\/",
                             "icon": "https:\/\/favicon.im\/od.ixcmstudio.cn"
                         },
                         {
-                            "id": "site-9-43",
+                            "id": "site-9-42",
                             "title": "Winlator",
                             "description": "通过 Wine、Box86 等在安卓设备上运行 Windows 应用",
                             "url": "https:\/\/github.com\/brunodev85\/winlator",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-44",
+                            "id": "site-9-43",
                             "title": "Winlator-Amod",
                             "description": "Winlator 阿飞修改版本",
                             "url": "https:\/\/github.com\/afeimod\/winlator-mod",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-45",
+                            "id": "site-9-44",
                             "title": "MiceWine",
                             "description": "在安卓上运行 Windows 软件和游戏",
                             "url": "https:\/\/github.com\/caplogistica\/MiceWine",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-46",
+                            "id": "site-9-45",
                             "title": "盖世游戏",
                             "description": "在安卓上运行 PC 游戏，可导入本地或 Steam 游戏",
                             "url": "https:\/\/gamehub.xiaoji.com\/zh-cn",
                             "icon": "https:\/\/favicon.im\/gamehub.xiaoji.com"
                         },
                         {
-                            "id": "site-9-47",
+                            "id": "site-9-46",
                             "title": "安卓端PC模拟器合集",
                             "description": "安卓上的 Wine 环境等",
                             "url": "https:\/\/www.bilibili.com\/read\/mobile?id=25407219",
                             "icon": "https:\/\/favicon.im\/www.bilibili.com"
                         },
                         {
-                            "id": "site-9-48",
+                            "id": "site-9-47",
                             "title": "WSL Dashboard",
                             "description": "现代、高性能、轻量级的 WSL 实例管理仪表板，基于 Rust 和 Slint 构建",
                             "url": "https:\/\/github.com\/owu\/wsl-dashboard",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-49",
+                            "id": "site-9-48",
                             "title": "WSABuilds",
                             "description": "Windows 安卓子系统，支持谷歌服务与 Root",
                             "url": "https:\/\/github.com\/MustardChef\/WSABuilds",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-50",
+                            "id": "site-9-49",
                             "title": "vphone-cli",
                             "description": "在 macOS 上运行完整 iOS",
                             "url": "https:\/\/github.com\/Lakr233\/vphone-cli",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-51",
+                            "id": "site-9-50",
                             "title": "Docker-OSX",
                             "description": "在 Docker 中运行 macOS",
                             "url": "https:\/\/github.com\/sickcodes\/Docker-OSX",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-52",
+                            "id": "site-9-51",
                             "title": "Reims-Go",
                             "description": "在 Windows 上运行带显卡硬件加速的 macOS 虚拟机，镜像直连 Apple 官方拉取",
                             "url": "https:\/\/github.com\/Nwflower\/reims-go",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-53",
+                            "id": "site-9-52",
                             "title": "WinBoat",
                             "description": "在 Linux 上运行 Windows 应用，实现无缝集成",
                             "url": "https:\/\/www.winboat.app\/",
                             "icon": "https:\/\/favicon.im\/www.winboat.app"
                         },
                         {
-                            "id": "site-9-54",
+                            "id": "site-9-53",
                             "title": "Waydroid",
                             "description": "在 Linux 系统上启动安卓系统",
                             "url": "https:\/\/waydro.id\/",
                             "icon": "https:\/\/favicon.im\/waydro.id"
                         },
                         {
-                            "id": "site-9-55",
+                            "id": "site-9-54",
                             "title": "redroid",
                             "description": "基于 KVM-QENU，在 docker 中运行安卓系统、云手机",
                             "url": "https:\/\/github.com\/remote-android\/redroid-doc\/",
