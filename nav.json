@@ -2175,293 +2175,328 @@
                         },
                         {
                             "id": "site-8-9",
+                            "title": "80Joy",
+                            "description": "H5 怀旧游戏合集，仙剑、拳皇 97、街机等免登录即玩",
+                            "url": "https:\/\/80joy.com",
+                            "icon": "https:\/\/favicon.im\/80joy.com"
+                        },
+                        {
+                            "id": "site-8-10",
+                            "title": "DOS游戏天堂",
+                            "description": "在线运行 DOS 经典游戏，仙剑奇侠传、金庸群侠传、大富翁等",
+                            "url": "https:\/\/dos.lol",
+                            "icon": "https:\/\/favicon.im\/dos.lol"
+                        },
+                        {
+                            "id": "site-8-11",
                             "title": "Emu666",
                             "description": "在浏览器运行经典老旧游戏",
                             "url": "https:\/\/www.emu666.com\/",
                             "icon": "https:\/\/favicon.im\/www.emu666.com"
                         },
                         {
-                            "id": "site-8-10",
+                            "id": "site-8-12",
                             "title": "EmulatorJS",
                             "description": "网页复古游戏模拟器",
                             "url": "https:\/\/www.emulatorjs.com\/",
                             "icon": "https:\/\/favicon.im\/www.emulatorjs.com"
                         },
                         {
-                            "id": "site-8-11",
+                            "id": "site-8-13",
+                            "title": "RetroGames",
+                            "description": "网页复古游戏模拟器，NES、SNES、世嘉等平台",
+                            "url": "https:\/\/classicgamezone.com",
+                            "icon": "https:\/\/favicon.im\/classicgamezone.com"
+                        },
+                        {
+                            "id": "site-8-14",
                             "title": "老游戏在线玩",
                             "description": "包含 NES、GB\/GBC\/GBA、NDS、PS 等",
                             "url": "https:\/\/zaixianwan.app\/",
                             "icon": "https:\/\/favicon.im\/zaixianwan.app"
                         },
                         {
-                            "id": "site-8-12",
+                            "id": "site-8-15",
                             "title": "低端游戏",
                             "description": "在线 PC 经典游戏，支持手柄，3DFX Voodoo 等",
                             "url": "https:\/\/ddyx.me\/",
                             "icon": "https:\/\/favicon.im\/ddyx.me"
                         },
                         {
-                            "id": "site-8-13",
+                            "id": "site-8-16",
                             "title": "Vimm's Lair",
                             "description": "26 个经典系统的所有游戏",
                             "url": "https:\/\/vimm.net\/vault\/",
                             "icon": "https:\/\/favicon.im\/vimm.net"
                         },
                         {
-                            "id": "site-8-14",
+                            "id": "site-8-17",
                             "title": "Poki",
                             "description": "在线 H5 游戏合集",
                             "url": "https:\/\/poki.cn\/",
                             "icon": "https:\/\/favicon.im\/poki.cn"
                         },
                         {
-                            "id": "site-8-15",
+                            "id": "site-8-18",
                             "title": "CrazyGames",
                             "description": "在线小游戏合集",
                             "url": "https:\/\/www.crazygames.com\/",
                             "icon": "https:\/\/favicon.im\/www.crazygames.com"
                         },
                         {
-                            "id": "site-8-16",
+                            "id": "site-8-19",
                             "title": "Y8",
                             "description": "在线小游戏合集",
                             "url": "https:\/\/zh.y8.com\/",
                             "icon": "https:\/\/favicon.im\/zh.y8.com"
                         },
                         {
-                            "id": "site-8-17",
+                            "id": "site-8-20",
                             "title": "itch.io",
                             "description": "在线小游戏合集",
                             "url": "https:\/\/itch.io\/games\/free\/platform-web",
                             "icon": "https:\/\/favicon.im\/itch.io"
                         },
                         {
-                            "id": "site-8-18",
+                            "id": "site-8-21",
                             "title": "PacoGames",
                             "description": "国外小游戏网站合集",
                             "url": "https:\/\/www.pacogames.com\/",
                             "icon": "https:\/\/favicon.im\/www.pacogames.com"
                         },
                         {
-                            "id": "site-8-19",
+                            "id": "site-8-22",
                             "title": "Java游戏小站",
                             "description": "Java 游戏资源集合",
                             "url": "https:\/\/java.owoemu.com\/",
                             "icon": "https:\/\/favicon.im\/java.owoemu.com"
                         },
                         {
-                            "id": "site-8-20",
+                            "id": "site-8-23",
                             "title": "Awesome JS Games",
                             "description": "JS 游戏以及相关资源",
                             "url": "https:\/\/i.pixcat.cn\/js-you-xi-yi-ji-xiang-guan-zi-yuan",
                             "icon": "https:\/\/favicon.im\/i.pixcat.cn"
                         },
                         {
-                            "id": "site-8-21",
+                            "id": "site-8-24",
                             "title": "Flashpoint",
                             "description": "Flash 档案馆，游戏与动画",
                             "url": "https:\/\/flashpointarchive.org\/",
                             "icon": "https:\/\/favicon.im\/flashpointarchive.org"
                         },
                         {
-                            "id": "site-8-22",
+                            "id": "site-8-25",
                             "title": "Flash保存计划",
                             "description": "那些曾带给我们欢乐的 Flash 作品",
                             "url": "https:\/\/flash.homes\/",
                             "icon": "https:\/\/favicon.im\/flash.homes"
                         },
                         {
-                            "id": "site-8-23",
+                            "id": "site-8-26",
                             "title": "oldswf ",
                             "description": "无需安装 flash 即可在线游玩的小游戏站",
                             "url": "https:\/\/oldswf.com\/",
                             "icon": "https:\/\/favicon.im\/oldswf.com"
                         },
                         {
-                            "id": "site-8-24",
+                            "id": "site-8-27",
                             "title": "Ruffle ",
                             "description": "通过 Ruffle 在现代浏览器中玩转 Flash",
                             "url": "https:\/\/ruffle.rs\/",
                             "icon": "https:\/\/favicon.im\/ruffle.rs"
                         },
                         {
-                            "id": "site-8-25",
+                            "id": "site-8-28",
                             "title": "安卓4游戏库",
                             "description": "安卓四时代老设备游戏库",
                             "url": "https:\/\/ad4gamesarchive.mysxl.cn\/",
                             "icon": "https:\/\/favicon.im\/ad4gamesarchive.mysxl.cn"
                         },
                         {
-                            "id": "site-8-26",
-                            "title": "NS游戏资源",
-                            "description": "Switch 520 资源站",
+                            "id": "site-8-29",
+                            "title": "Switch520",
+                            "description": "Switch 游戏资源站",
                             "url": "https:\/\/www.gamer520.com\/",
                             "icon": "https:\/\/favicon.im\/www.gamer520.com"
                         },
                         {
-                            "id": "site-8-27",
+                            "id": "site-8-30",
+                            "title": "NS头号玩家",
+                            "description": "Switch 游戏资源合集，兼 PS4、PC 游戏与汉化移植",
+                            "url": "https:\/\/nsthwj.cn",
+                            "icon": "https:\/\/favicon.im\/nsthwj.cn"
+                        },
+                        {
+                            "id": "site-8-31",
                             "title": "白嫖游戏速报",
                             "description": "聚合 Steam、Epic 等平台的限免资讯",
                             "url": "https:\/\/gameinfo.gbtgame.me\/",
                             "icon": "https:\/\/favicon.im\/gameinfo.gbtgame.me"
                         },
                         {
-                            "id": "site-8-28",
+                            "id": "site-8-32",
                             "title": "喜加一",
                             "description": "当下可以白嫖的游戏",
                             "url": "https:\/\/www.ithome.com\/zt\/xijiayi",
                             "icon": "https:\/\/favicon.im\/www.ithome.com"
                         },
                         {
-                            "id": "site-8-29",
+                            "id": "site-8-33",
                             "title": "SteamDB",
                             "description": "Steam 第三方数据库，追踪价格及限时免费活动",
                             "url": "https:\/\/steamdb.info\/",
                             "icon": "https:\/\/favicon.im\/steamdb.info"
                         },
                         {
-                            "id": "site-8-30",
+                            "id": "site-8-34",
                             "title": "模拟器与ROM资源索引",
                             "description": "模拟器与 ROM 资源汇总索引",
                             "url": "https:\/\/fmhy.net\/gaming#emulation-roms",
                             "icon": "https:\/\/favicon.im\/fmhy.net"
                         },
                         {
-                            "id": "site-8-31",
+                            "id": "site-8-35",
                             "title": "Cemu Guide",
                             "description": "Wii U 模拟器",
                             "url": "https:\/\/cemu.cfw.guide\/",
                             "icon": "https:\/\/favicon.im\/cemu.cfw.guide"
                         },
                         {
-                            "id": "site-8-32",
+                            "id": "site-8-36",
                             "title": "Dolphin",
                             "description": "Wii 模拟器",
                             "url": "https:\/\/cn.dolphin-emu.org\/",
                             "icon": "https:\/\/favicon.im\/cn.dolphin-emu.org"
                         },
                         {
-                            "id": "site-8-33",
+                            "id": "site-8-37",
                             "title": "Lemuroid",
                             "description": "Lemuroid 模拟器，NES、SNES、GB、GBC、GBA、NDS、PCE、NGP、NGC、WS、WSC、3DS",
                             "url": "https:\/\/f-droid.org\/zh_Hans\/packages\/com.swordfish.lemuroid\/",
                             "icon": "https:\/\/favicon.im\/f-droid.org"
                         },
                         {
-                            "id": "site-8-34",
+                            "id": "site-8-38",
                             "title": "RetroArch",
                             "description": "跨平台 38 合 1 全能模拟器",
                             "url": "https:\/\/www.retroarch.com\/",
                             "icon": "https:\/\/favicon.im\/www.retroarch.com"
                         },
                         {
-                            "id": "site-8-35",
+                            "id": "site-8-39",
                             "title": "GameNative",
                             "description": "开源 Steam 第三方安卓客户端，在移动端玩 PC 游戏",
                             "url": "https:\/\/github.com\/utkarshdalal\/GameNative",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-8-36",
+                            "id": "site-8-40",
                             "title": "DroidDeck",
                             "description": "把 Steam OS 的体验带到安卓系统",
                             "url": "https:\/\/github.com\/Droid-Deck\/DroidDeck",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-8-37",
+                            "id": "site-8-41",
                             "title": "Batocera",
                             "description": "基于 Linux 的复古游戏系统",
                             "url": "https:\/\/batocera.org\/",
                             "icon": "https:\/\/favicon.im\/batocera.org"
                         },
                         {
-                            "id": "site-8-38",
+                            "id": "site-8-42",
                             "title": "EmuELEC",
                             "description": "基于 LibreELEC 的复古游戏模拟器系统，适用于 ARM 环境",
                             "url": "https:\/\/bing.com\/search?q=EmuELEC",
                             "icon": "https:\/\/favicon.im\/bing.com"
                         },
                         {
-                            "id": "site-8-39",
+                            "id": "site-8-43",
                             "title": "Armada",
                             "description": "类似 SteamOS 的 Linux 发行版，让骁龙 ARM 掌机跑 PC 游戏",
                             "url": "https:\/\/github.com\/virtudude\/armada",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-8-40",
+                            "id": "site-8-44",
                             "title": "Pcstory",
                             "description": "蘑菇游戏下载器，5.0 版本",
                             "url": "https:\/\/7zip.lanzoue.com\/itgNi0nvsw8d",
                             "icon": "https:\/\/favicon.im\/7zip.lanzoue.com"
                         },
                         {
-                            "id": "site-8-41",
+                            "id": "site-8-45",
                             "title": "PVZ资源",
                             "description": "植物大战僵尸各类版本，含破解",
                             "url": "http:\/\/lonelystar.org\/download.htm",
                             "icon": "https:\/\/favicon.im\/lonelystar.org"
                         },
                         {
-                            "id": "site-8-42",
+                            "id": "site-8-46",
+                            "title": "PVZ网页版",
+                            "description": "植物大战僵尸 HTML5 网页版，免下载在线玩",
+                            "url": "https:\/\/game.moe.ms",
+                            "icon": "https:\/\/favicon.im\/game.moe.ms"
+                        },
+                        {
+                            "id": "site-8-47",
                             "title": "PVZ杂交版",
                             "description": "植物大战僵尸杂交版",
                             "url": "https:\/\/pvzgame.net\/",
                             "icon": "https:\/\/favicon.im\/pvzgame.net"
                         },
                         {
-                            "id": "site-8-43",
+                            "id": "site-8-48",
                             "title": "MC资源",
                             "description": "Minecraft 各版本整合",
                             "url": "https:\/\/mc.minebbs.com\/",
                             "icon": "https:\/\/favicon.im\/mc.minebbs.com"
                         },
                         {
-                            "id": "site-8-44",
+                            "id": "site-8-49",
                             "title": "MC导航",
                             "description": "Minecraft 网址导航",
                             "url": "https:\/\/www.mcnav.net\/",
                             "icon": "https:\/\/favicon.im\/www.mcnav.net"
                         },
                         {
-                            "id": "site-8-45",
+                            "id": "site-8-50",
                             "title": "Ballance",
                             "description": "平衡球资源整合",
                             "url": "https:\/\/ballance.jxpxxzj.cn\/wiki\/Ballance%E5%90%A7%E5%AF%BC%E8%88%AA%E8%B4%B4",
                             "icon": "https:\/\/favicon.im\/ballance.jxpxxzj.cn"
                         },
                         {
-                            "id": "site-8-46",
+                            "id": "site-8-51",
                             "title": "3DM Mod站",
                             "description": "下载您感兴趣的模组和资源",
                             "url": "https:\/\/mod.3dmgame.com\/",
                             "icon": "https:\/\/favicon.im\/mod.3dmgame.com"
                         },
                         {
-                            "id": "site-8-47",
+                            "id": "site-8-52",
                             "title": "WeMod",
                             "description": "游戏作弊、修改器和 Mod",
                             "url": "https:\/\/www.wemod.com\/zh",
                             "icon": "https:\/\/favicon.im\/www.wemod.com"
                         },
                         {
-                            "id": "site-8-48",
+                            "id": "site-8-53",
                             "title": "CE修改器",
                             "description": "Cheat Engine 中文版",
                             "url": "https:\/\/www.ghxi.com\/ce.html",
                             "icon": "https:\/\/favicon.im\/www.ghxi.com"
                         },
                         {
-                            "id": "site-8-49",
+                            "id": "site-8-54",
                             "title": "GG修改器",
                             "description": "安卓游戏数值修改工具",
                             "url": "https:\/\/gameguardian.net\/forum\/files\/",
                             "icon": "https:\/\/favicon.im\/gameguardian.net"
                         },
                         {
-                            "id": "site-8-50",
+                            "id": "site-8-55",
                             "title": "Game Cheats Manager",
                             "description": "游戏修改器一站式解决方案",
                             "url": "https:\/\/github.com\/dyang886\/Game-Cheats-Manager\/",
