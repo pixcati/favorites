@@ -2749,111 +2749,125 @@
                         },
                         {
                             "id": "site-9-38",
+                            "title": "AndVM",
+                            "description": "在手机上运行安卓 GSI 虚拟机，支持快照与 Magisk",
+                            "url": "https:\/\/www.andvm.cn\/",
+                            "icon": "https:\/\/favicon.im\/www.andvm.cn"
+                        },
+                        {
+                            "id": "site-9-39",
                             "title": "iDroid",
                             "description": "在安卓上原生运行完整 iOS，无需 Root 或刷机，可安装 ipa 应用",
                             "url": "https:\/\/idroid.run\/",
                             "icon": "https:\/\/favicon.im\/idroid.run"
                         },
                         {
-                            "id": "site-9-39",
+                            "id": "site-9-40",
+                            "title": "silike",
+                            "description": "在浏览器和安卓上运行 iOS 应用",
+                            "url": "https:\/\/silike.app\/zh\/",
+                            "icon": "https:\/\/favicon.im\/silike.app"
+                        },
+                        {
+                            "id": "site-9-41",
                             "title": "Termux",
                             "description": "带软件包的终端模拟器",
                             "url": "https:\/\/f-droid.org\/zh_Hans\/packages\/com.termux\/",
                             "icon": "https:\/\/favicon.im\/f-droid.org"
                         },
                         {
-                            "id": "site-9-40",
+                            "id": "site-9-42",
                             "title": "Termux魔改版",
                             "description": "ZeroTermux、uTermux 等版本",
                             "url": "https:\/\/od.ixcmstudio.cn\/repository\/main\/ZeroTermux\/",
                             "icon": "https:\/\/favicon.im\/od.ixcmstudio.cn"
                         },
                         {
-                            "id": "site-9-41",
+                            "id": "site-9-43",
                             "title": "Winlator",
                             "description": "通过 Wine、Box86 等在安卓设备上运行 Windows 应用",
                             "url": "https:\/\/github.com\/brunodev85\/winlator",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-42",
+                            "id": "site-9-44",
                             "title": "Winlator-Amod",
                             "description": "Winlator 阿飞修改版本",
                             "url": "https:\/\/github.com\/afeimod\/winlator-mod",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-43",
+                            "id": "site-9-45",
                             "title": "MiceWine",
                             "description": "在安卓上运行 Windows 软件和游戏",
                             "url": "https:\/\/github.com\/caplogistica\/MiceWine",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-44",
+                            "id": "site-9-46",
                             "title": "盖世游戏",
                             "description": "在安卓上运行 PC 游戏，可导入本地或 Steam 游戏",
                             "url": "https:\/\/gamehub.xiaoji.com\/zh-cn",
                             "icon": "https:\/\/favicon.im\/gamehub.xiaoji.com"
                         },
                         {
-                            "id": "site-9-45",
+                            "id": "site-9-47",
                             "title": "安卓端PC模拟器合集",
                             "description": "安卓上的 Wine 环境等",
                             "url": "https:\/\/www.bilibili.com\/read\/mobile?id=25407219",
                             "icon": "https:\/\/favicon.im\/www.bilibili.com"
                         },
                         {
-                            "id": "site-9-46",
+                            "id": "site-9-48",
                             "title": "WSL Dashboard",
                             "description": "现代、高性能、轻量级的 WSL 实例管理仪表板，基于 Rust 和 Slint 构建",
                             "url": "https:\/\/github.com\/owu\/wsl-dashboard",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-47",
+                            "id": "site-9-49",
                             "title": "WSABuilds",
                             "description": "Windows 安卓子系统，支持谷歌服务与 Root",
                             "url": "https:\/\/github.com\/MustardChef\/WSABuilds",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-48",
+                            "id": "site-9-50",
                             "title": "vphone-cli",
                             "description": "在 macOS 上运行完整 iOS",
                             "url": "https:\/\/github.com\/Lakr233\/vphone-cli",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-49",
+                            "id": "site-9-51",
                             "title": "Docker-OSX",
                             "description": "在 Docker 中运行 macOS",
                             "url": "https:\/\/github.com\/sickcodes\/Docker-OSX",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-50",
+                            "id": "site-9-52",
                             "title": "Reims-Go",
                             "description": "在 Windows 上运行带显卡硬件加速的 macOS 虚拟机，镜像直连 Apple 官方拉取",
                             "url": "https:\/\/github.com\/Nwflower\/reims-go",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-51",
+                            "id": "site-9-53",
                             "title": "WinBoat",
                             "description": "在 Linux 上运行 Windows 应用，实现无缝集成",
                             "url": "https:\/\/www.winboat.app\/",
                             "icon": "https:\/\/favicon.im\/www.winboat.app"
                         },
                         {
-                            "id": "site-9-52",
+                            "id": "site-9-54",
                             "title": "Waydroid",
                             "description": "在 Linux 系统上启动安卓系统",
                             "url": "https:\/\/waydro.id\/",
                             "icon": "https:\/\/favicon.im\/waydro.id"
                         },
                         {
-                            "id": "site-9-53",
+                            "id": "site-9-55",
                             "title": "redroid",
                             "description": "基于 KVM-QENU，在 docker 中运行安卓系统、云手机",
                             "url": "https:\/\/github.com\/remote-android\/redroid-doc\/",
@@ -2910,153 +2924,160 @@
                         },
                         {
                             "id": "site-10-5",
+                            "title": "HelloWindows",
+                            "description": "精校完整的 Windows 原版系统下载仓储站",
+                            "url": "https:\/\/hellowindows.cn\/",
+                            "icon": "https:\/\/favicon.im\/hellowindows.cn"
+                        },
+                        {
+                            "id": "site-10-6",
                             "title": "Ventoy",
                             "description": "多系统多镜像启动盘",
                             "url": "https:\/\/www.ventoy.net\/cn\/",
                             "icon": "https:\/\/favicon.im\/www.ventoy.net"
                         },
                         {
-                            "id": "site-10-6",
+                            "id": "site-10-7",
                             "title": "PVE",
                             "description": "Proxmox VE，在同环境同时跑任意多个系统",
                             "url": "https:\/\/www.iplaysoft.com\/pve.html",
                             "icon": "https:\/\/favicon.im\/www.iplaysoft.com"
                         },
                         {
-                            "id": "site-10-7",
+                            "id": "site-10-8",
                             "title": "Edgeless",
                             "description": "强大而优雅的半开源 PE 工具",
                             "url": "https:\/\/home.edgeless.top\/",
                             "icon": "https:\/\/favicon.im\/home.edgeless.top"
                         },
                         {
-                            "id": "site-10-8",
+                            "id": "site-10-9",
                             "title": "FirPE Project",
                             "description": "最适合年轻人的 PE",
                             "url": "https:\/\/firpe.cn\/",
                             "icon": "https:\/\/favicon.im\/firpe.cn"
                         },
                         {
-                            "id": "site-10-9",
+                            "id": "site-10-10",
                             "title": "HotPE",
                             "description": "一个纯净、强大、优雅的 PE 工具箱",
                             "url": "https:\/\/www.hotpe.top\/",
                             "icon": "https:\/\/favicon.im\/www.hotpe.top"
                         },
                         {
-                            "id": "site-10-10",
+                            "id": "site-10-11",
                             "title": "SysRi",
                             "description": "一个纯净、强大、易用的系统重装工具",
                             "url": "https:\/\/sysri.cn\/",
                             "icon": "https:\/\/favicon.im\/sysri.cn"
                         },
                         {
-                            "id": "site-10-11",
+                            "id": "site-10-12",
                             "title": "Android x86",
                             "description": "Android x86 镜像",
                             "url": "https:\/\/www.android-x86.org\/releases.html",
                             "icon": "https:\/\/favicon.im\/www.android-x86.org"
                         },
                         {
-                            "id": "site-10-12",
+                            "id": "site-10-13",
                             "title": "Bliss OS For PC",
                             "description": "内置 KernelSU 的 Android x86 系统",
                             "url": "https:\/\/blissos.org\/",
                             "icon": "https:\/\/favicon.im\/blissos.org"
                         },
                         {
-                            "id": "site-10-13",
+                            "id": "site-10-14",
                             "title": "黑苹果",
                             "description": "MacOS 镜像",
                             "url": "https:\/\/mackext.com\/category\/macos\/",
                             "icon": "https:\/\/favicon.im\/mackext.com"
                         },
                         {
-                            "id": "site-10-14",
+                            "id": "site-10-15",
                             "title": "阿里巴巴开源镜像站",
                             "description": "阿里巴巴开源镜像站",
                             "url": "https:\/\/mirrors.aliyun.com\/",
                             "icon": "https:\/\/favicon.im\/mirrors.aliyun.com"
                         },
                         {
-                            "id": "site-10-15",
+                            "id": "site-10-16",
                             "title": "清华大学开源镜像站",
                             "description": "清华大学开源镜像站",
                             "url": "https:\/\/mirrors.tuna.tsinghua.edu.cn\/",
                             "icon": "https:\/\/favicon.im\/mirrors.tuna.tsinghua.edu.cn"
                         },
                         {
-                            "id": "site-10-16",
+                            "id": "site-10-17",
                             "title": "中科大开源镜像站",
                             "description": "中科大开源镜像站",
                             "url": "https:\/\/mirrors.ustc.edu.cn\/",
                             "icon": "https:\/\/favicon.im\/mirrors.ustc.edu.cn"
                         },
                         {
-                            "id": "site-10-17",
+                            "id": "site-10-18",
                             "title": "镜像站汇总 ①",
                             "description": "镜像站合集",
                             "url": "https:\/\/i.pixcat.cn\/jing-xiang-zhan-hui-zong",
                             "icon": "https:\/\/favicon.im\/i.pixcat.cn"
                         },
                         {
-                            "id": "site-10-18",
+                            "id": "site-10-19",
                             "title": "镜像站汇总 ②",
                             "description": "Docker、Huggingface、NPM 镜像",
                             "url": "https:\/\/iui.su\/3635\/",
                             "icon": "https:\/\/favicon.im\/iui.su"
                         },
                         {
-                            "id": "site-10-19",
+                            "id": "site-10-20",
                             "title": "雨夜回廊的系统资源整理",
                             "description": "优质的操作系统相关工具整理列表",
                             "url": "https:\/\/myql.eu.org\/article\/%E7%B3%BB%E7%BB%9F",
                             "icon": "https:\/\/favicon.im\/myql.eu.org"
                         },
                         {
-                            "id": "site-10-20",
+                            "id": "site-10-21",
                             "title": "前端公共库汇总",
                             "description": "前端 JS、CSS 静态资源公共库，含评测及推荐",
                             "url": "https:\/\/51.ruyo.net\/12387.html",
                             "icon": "https:\/\/favicon.im\/51.ruyo.net"
                         },
                         {
-                            "id": "site-10-21",
+                            "id": "site-10-22",
                             "title": "Docker镜像加速 ①",
                             "description": "Docker Hub 加速",
                             "url": "https:\/\/51.ruyo.net\/18416.html",
                             "icon": "https:\/\/favicon.im\/51.ruyo.net"
                         },
                         {
-                            "id": "site-10-22",
+                            "id": "site-10-23",
                             "title": "Docker镜像加速 ②",
                             "description": "Docker Hub 加速",
                             "url": "https:\/\/www.wangdu.site\/course\/2109.html",
                             "icon": "https:\/\/favicon.im\/www.wangdu.site"
                         },
                         {
-                            "id": "site-10-23",
+                            "id": "site-10-24",
                             "title": "HF-Mirror",
                             "description": "Huggingface 镜像站",
                             "url": "https:\/\/hf-mirror.com\/",
                             "icon": "https:\/\/favicon.im\/hf-mirror.com"
                         },
                         {
-                            "id": "site-10-24",
+                            "id": "site-10-25",
                             "title": "ClawHub 镜像站",
                             "description": "ClawHub 中国官方镜像站，由火山引擎提供支持",
                             "url": "https:\/\/cn.clawhub-mirror.com\/",
                             "icon": "https:\/\/favicon.im\/cn.clawhub-mirror.com"
                         },
                         {
-                            "id": "site-10-25",
+                            "id": "site-10-26",
                             "title": "FydeOS",
                             "description": "基于 Chrome OS，同时支持安卓与 Linux 应用",
                             "url": "https:\/\/fydeos.com\/",
                             "icon": "https:\/\/favicon.im\/fydeos.com"
                         },
                         {
-                            "id": "site-10-26",
+                            "id": "site-10-27",
                             "title": "AnduinOS",
                             "description": "Win11 皮肤主题的 Ubuntu 系统",
                             "url": "https:\/\/www.anduinos.com\/",
