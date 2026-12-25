@@ -1818,10 +1818,10 @@
                         },
                         {
                             "id": "site-7-10",
-                            "title": "恢复文件与数据",
-                            "description": "微软出品恢复工具的可视化版本",
-                            "url": "https:\/\/www.disktool.cn\/recovery\/winfr.html",
-                            "icon": "https:\/\/favicon.im\/www.disktool.cn"
+                            "title": "数据恢复工具汇总",
+                            "description": "常用开源或免费的误删、格式化、分区丢失与坏道数据恢复工具收集汇总",
+                            "url": "https:\/\/i.pixcat.cn\/shu-ju-hui-fu-gong-ju",
+                            "icon": "https:\/\/favicon.im\/i.pixcat.cn"
                         },
                         {
                             "id": "site-7-11",
