@@ -2063,34 +2063,27 @@
                         },
                         {
                             "id": "site-7-45",
-                            "title": "异次元软件世界",
-                            "description": "高质量软件图文",
-                            "url": "https:\/\/www.iplaysoft.com\/",
-                            "icon": "https:\/\/favicon.im\/www.iplaysoft.com"
-                        },
-                        {
-                            "id": "site-7-46",
                             "title": "投屏工具汇总",
                             "description": "开源免费的手机、电脑与电视投屏及游戏串流工具收集汇总",
                             "url": "https:\/\/i.pixcat.cn\/tou-ping-gong-ju",
                             "icon": "https:\/\/favicon.im\/i.pixcat.cn"
                         },
                         {
-                            "id": "site-7-47",
+                            "id": "site-7-46",
                             "title": "下载器汇总",
                             "description": "常用开源或免费的通用下载管理器、多协议与磁力 BT 下载工具收集汇总",
                             "url": "https:\/\/i.pixcat.cn\/xia-zai-qi-hui-zong",
                             "icon": "https:\/\/favicon.im\/i.pixcat.cn"
                         },
                         {
-                            "id": "site-7-48",
+                            "id": "site-7-47",
                             "title": "截图与录屏工具汇总",
                             "description": "开源免费的截图、贴图、长截图、录屏与截图 OCR 工具收集汇总",
                             "url": "https:\/\/i.pixcat.cn\/jie-tu-yu-lu-ping-gong-ju",
                             "icon": "https:\/\/favicon.im\/i.pixcat.cn"
                         },
                         {
-                            "id": "site-7-49",
+                            "id": "site-7-48",
                             "title": "QQ微信防撤回",
                             "description": "PC 微信 QQ 防撤回补丁",
                             "url": "https:\/\/github.com\/huiyadanli\/RevokeMsgPatcher\/wiki",
@@ -2728,31 +2721,31 @@
                         },
                         {
                             "id": "site-9-35",
+                            "title": "AndVM",
+                            "description": "在手机上运行安卓 GSI 虚拟机，支持快照与 Magisk",
+                            "url": "https:\/\/www.andvm.cn\/",
+                            "icon": "https:\/\/favicon.im\/www.andvm.cn"
+                        },
+                        {
+                            "id": "site-9-36",
                             "title": "小小容器",
                             "description": "给所有安卓 arm64 设备的 PC 应用引擎",
                             "url": "https:\/\/github.com\/Cateners\/tiny_computer",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-36",
+                            "id": "site-9-37",
                             "title": "虚拟电脑",
                             "description": "安卓手机秒变 Linux 桌面电脑",
                             "url": "http:\/\/124.221.123.125\/cn\/",
                             "icon": "https:\/\/favicon.im\/124.221.123.125"
                         },
                         {
-                            "id": "site-9-37",
+                            "id": "site-9-38",
                             "title": "DroidVM",
                             "description": "安卓上的虚拟机管理器，支持高通 Gunyah、联发科 GenieZone 与 Linux KVM",
                             "url": "https:\/\/github.com\/Droid-VM\/DroidVM",
                             "icon": "https:\/\/favicon.im\/github.com"
-                        },
-                        {
-                            "id": "site-9-38",
-                            "title": "AndVM",
-                            "description": "在手机上运行安卓 GSI 虚拟机，支持快照与 Magisk",
-                            "url": "https:\/\/www.andvm.cn\/",
-                            "icon": "https:\/\/favicon.im\/www.andvm.cn"
                         },
                         {
                             "id": "site-9-39",
@@ -4038,7 +4031,7 @@
                         {
                             "id": "site-15-29",
                             "title": "异次元软件世界",
-                            "description": "高质量软件分享",
+                            "description": "分享免费软件、网络应用与使用教程，覆盖 Windows、Mac、安卓与 iOS",
                             "url": "https:\/\/www.iplaysoft.com\/",
                             "icon": "https:\/\/favicon.im\/www.iplaysoft.com"
                         },
