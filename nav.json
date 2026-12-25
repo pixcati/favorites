@@ -2623,10 +2623,10 @@
                         },
                         {
                             "id": "site-9-20",
-                            "title": "地理位置模拟",
-                            "description": "基于安卓调试 API + 百度地图实现的虚拟定位工具",
-                            "url": "https:\/\/github.com\/ZCShou\/GoGoGo",
-                            "icon": "https:\/\/favicon.im\/github.com"
+                            "title": "安卓虚拟定位",
+                            "description": "常用开源或免费的免 Root 模拟位置与 LSPosed 虚拟定位模块收集汇总",
+                            "url": "https:\/\/i.pixcat.cn\/an-zhuo-xu-ni-ding-wei",
+                            "icon": "https:\/\/favicon.im\/i.pixcat.cn"
                         },
                         {
                             "id": "site-9-21",
