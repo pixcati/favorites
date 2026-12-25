@@ -2644,10 +2644,10 @@
                         },
                         {
                             "id": "site-9-23",
-                            "title": "巨魔 2 ",
-                            "description": "通过 TrollStore 免越狱安装 IPA",
-                            "url": "https:\/\/www.52pojie.cn\/thread-1862815-1-1.html",
-                            "icon": "https:\/\/favicon.im\/www.52pojie.cn"
+                            "title": "巨魔 2",
+                            "description": "开源 iOS 永久签名工具，免越狱永久安装 IPA，支持 iOS 14.0–16.6.1、16.7 RC 与 17.0",
+                            "url": "https:\/\/github.com\/opa334\/TrollStore",
+                            "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
                             "id": "site-9-24",
