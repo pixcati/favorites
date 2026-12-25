@@ -2077,13 +2077,20 @@
                         },
                         {
                             "id": "site-7-47",
+                            "title": "下载器汇总",
+                            "description": "开源免费的通用下载管理器、多协议与磁力 BT 下载工具收集汇总",
+                            "url": "https:\/\/i.pixcat.cn\/xia-zai-qi-hui-zong",
+                            "icon": "https:\/\/favicon.im\/i.pixcat.cn"
+                        },
+                        {
+                            "id": "site-7-48",
                             "title": "截图神器",
                             "description": "PixXin 支持截取动图、贴图、长截图、OCR 等功能",
                             "url": "https:\/\/pixpinapp.com\/",
                             "icon": "https:\/\/favicon.im\/pixpinapp.com"
                         },
                         {
-                            "id": "site-7-48",
+                            "id": "site-7-49",
                             "title": "QQ微信防撤回",
                             "description": "PC 微信 QQ 防撤回补丁",
                             "url": "https:\/\/github.com\/huiyadanli\/RevokeMsgPatcher\/wiki",
