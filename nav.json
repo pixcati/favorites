@@ -838,10 +838,10 @@
                         },
                         {
                             "id": "site-3-12",
-                            "title": "TG 频道搜索",
-                            "description": "查找 Telegram 上的公共频道",
-                            "url": "https:\/\/tgchannels.me\/",
-                            "icon": "https:\/\/favicon.im\/tgchannels.me"
+                            "title": "TGbox",
+                            "description": "Telegram 频道、群组与机器人目录，含成员数与活跃度",
+                            "url": "https:\/\/tgbox.cc\/",
+                            "icon": "https:\/\/favicon.im\/tgbox.cc"
                         },
                         {
                             "id": "site-3-13",
