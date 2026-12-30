@@ -2805,104 +2805,111 @@
                         },
                         {
                             "id": "site-9-40",
+                            "title": "wasmdroid",
+                            "description": "浏览器中完整运行 Android 15 至 17，拖入 APK 即可安装",
+                            "url": "https:\/\/github.com\/Aditya1404Sal\/wasmdroid",
+                            "icon": "https:\/\/favicon.im\/github.com"
+                        },
+                        {
+                            "id": "site-9-41",
                             "title": "Termux",
                             "description": "带软件包的终端模拟器",
                             "url": "https:\/\/f-droid.org\/zh_Hans\/packages\/com.termux\/",
                             "icon": "https:\/\/favicon.im\/f-droid.org"
                         },
                         {
-                            "id": "site-9-41",
+                            "id": "site-9-42",
                             "title": "Termux魔改版",
                             "description": "ZeroTermux、uTermux 等版本",
                             "url": "https:\/\/od.ixcmstudio.cn\/repository\/main\/ZeroTermux\/",
                             "icon": "https:\/\/favicon.im\/od.ixcmstudio.cn"
                         },
                         {
-                            "id": "site-9-42",
+                            "id": "site-9-43",
                             "title": "Winlator",
                             "description": "通过 Wine、Box86 等在安卓设备上运行 Windows 应用",
                             "url": "https:\/\/github.com\/brunodev85\/winlator",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-43",
+                            "id": "site-9-44",
                             "title": "Winlator-Amod",
                             "description": "Winlator 阿飞修改版本",
                             "url": "https:\/\/github.com\/afeimod\/winlator-mod",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-44",
+                            "id": "site-9-45",
                             "title": "MiceWine",
                             "description": "在安卓上运行 Windows 软件和游戏",
                             "url": "https:\/\/github.com\/caplogistica\/MiceWine",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-45",
+                            "id": "site-9-46",
                             "title": "盖世游戏",
                             "description": "在安卓上运行 PC 游戏，可导入本地或 Steam 游戏",
                             "url": "https:\/\/gamehub.xiaoji.com\/zh-cn",
                             "icon": "https:\/\/favicon.im\/gamehub.xiaoji.com"
                         },
                         {
-                            "id": "site-9-46",
+                            "id": "site-9-47",
                             "title": "安卓端PC模拟器合集",
                             "description": "安卓上的 Wine 环境等",
                             "url": "https:\/\/www.bilibili.com\/read\/mobile?id=25407219",
                             "icon": "https:\/\/favicon.im\/www.bilibili.com"
                         },
                         {
-                            "id": "site-9-47",
+                            "id": "site-9-48",
                             "title": "WSL Dashboard",
                             "description": "现代、高性能、轻量级的 WSL 实例管理仪表板，基于 Rust 和 Slint 构建",
                             "url": "https:\/\/github.com\/owu\/wsl-dashboard",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-48",
+                            "id": "site-9-49",
                             "title": "WSABuilds",
                             "description": "Windows 安卓子系统，支持谷歌服务与 Root",
                             "url": "https:\/\/github.com\/MustardChef\/WSABuilds",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-49",
+                            "id": "site-9-50",
                             "title": "vphone-cli",
                             "description": "在 macOS 上运行完整 iOS",
                             "url": "https:\/\/github.com\/Lakr233\/vphone-cli",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-50",
+                            "id": "site-9-51",
                             "title": "Docker-OSX",
                             "description": "在 Docker 中运行 macOS",
                             "url": "https:\/\/github.com\/sickcodes\/Docker-OSX",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-51",
+                            "id": "site-9-52",
                             "title": "Reims-Go",
                             "description": "在 Windows 上运行带显卡硬件加速的 macOS 虚拟机，镜像直连 Apple 官方拉取",
                             "url": "https:\/\/github.com\/Nwflower\/reims-go",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-9-52",
+                            "id": "site-9-53",
                             "title": "WinBoat",
                             "description": "在 Linux 上运行 Windows 应用，实现无缝集成",
                             "url": "https:\/\/www.winboat.app\/",
                             "icon": "https:\/\/favicon.im\/www.winboat.app"
                         },
                         {
-                            "id": "site-9-53",
+                            "id": "site-9-54",
                             "title": "Waydroid",
                             "description": "在 Linux 系统上启动安卓系统",
                             "url": "https:\/\/waydro.id\/",
                             "icon": "https:\/\/favicon.im\/waydro.id"
                         },
                         {
-                            "id": "site-9-54",
+                            "id": "site-9-55",
                             "title": "redroid",
                             "description": "基于 KVM-QENU，在 docker 中运行安卓系统、云手机",
                             "url": "https:\/\/github.com\/remote-android\/redroid-doc\/",
