@@ -915,10 +915,10 @@
                         },
                         {
                             "id": "site-3-23",
-                            "title": "探索者小舒",
-                            "description": "在多个引擎间切换搜索",
-                            "url": "https:\/\/xiaoshuapp.com\/explorer\/",
-                            "icon": "https:\/\/favicon.im\/xiaoshuapp.com"
+                            "title": "Agent Reach",
+                            "description": "开源免费的 AI 智能体联网工具，一条命令读取与搜索 X、Reddit、YouTube、GitHub、哔哩哔哩与小红书",
+                            "url": "https:\/\/github.com\/Panniantong\/Agent-Reach",
+                            "icon": "https:\/\/favicon.im\/github.com"
                         }
                     ]
                 }
