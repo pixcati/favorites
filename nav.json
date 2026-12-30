@@ -3995,132 +3995,139 @@
                         },
                         {
                             "id": "site-15-19",
+                            "title": "GeekHub资源分享",
+                            "description": "每日分享开源项目、软件与网站资源，附项目介绍与点评，内容同步自 Telegram 频道",
+                            "url": "https:\/\/gh.miyi23.top\/",
+                            "icon": "https:\/\/favicon.im\/gh.miyi23.top"
+                        },
+                        {
+                            "id": "site-15-20",
                             "title": "AI情报局",
                             "description": "每日精选 GitHub 开源项目与实用软件工具，附官网链接与使用说明，内容同步自 Telegram 频道",
                             "url": "https:\/\/shenzjd.com\/",
                             "icon": "https:\/\/favicon.im\/shenzjd.com"
                         },
                         {
-                            "id": "site-15-20",
+                            "id": "site-15-21",
                             "title": "文武科技柜",
                             "description": "文武科技柜",
                             "url": "https:\/\/www.wangdu.site\/",
                             "icon": "https:\/\/favicon.im\/www.wangdu.site"
                         },
                         {
-                            "id": "site-15-21",
+                            "id": "site-15-22",
                             "title": "面向租客的租房导航",
                             "description": "轻松找到理想住所",
                             "url": "https:\/\/yaxiaozu.ababtools.com\/",
                             "icon": "https:\/\/favicon.im\/yaxiaozu.ababtools.com"
                         },
                         {
-                            "id": "site-15-22",
+                            "id": "site-15-23",
                             "title": "挖站否",
                             "description": "挖掘建站的乐趣",
                             "url": "https:\/\/wzfou.com\/",
                             "icon": "https:\/\/favicon.im\/wzfou.com"
                         },
                         {
-                            "id": "site-15-23",
+                            "id": "site-15-24",
                             "title": "建站百科",
                             "description": "VPS 优惠、便宜 VPS、免费资源等",
                             "url": "https:\/\/www.jzbk.net\/",
                             "icon": "https:\/\/favicon.im\/www.jzbk.net"
                         },
                         {
-                            "id": "site-15-24",
+                            "id": "site-15-25",
                             "title": "主机百科",
                             "description": "VPS 主机信息和主机测评",
                             "url": "https:\/\/zhujiwiki.com\/",
                             "icon": "https:\/\/favicon.im\/zhujiwiki.com"
                         },
                         {
-                            "id": "site-15-25",
+                            "id": "site-15-26",
                             "title": "XTROJAN黑科技",
                             "description": "科学上网学习",
                             "url": "https:\/\/xtrojan.net\/",
                             "icon": "https:\/\/favicon.im\/xtrojan.net"
                         },
                         {
-                            "id": "site-15-26",
+                            "id": "site-15-27",
                             "title": "GitHub中文社区",
                             "description": "GitHub 中文社区",
                             "url": "https:\/\/github-cn.com\/",
                             "icon": "https:\/\/favicon.im\/github-cn.com"
                         },
                         {
-                            "id": "site-15-27",
+                            "id": "site-15-28",
                             "title": "HelloGitHub",
                             "description": "分享 GitHub 上有趣、入门级的开源项目",
                             "url": "https:\/\/hellogithub.com\/",
                             "icon": "https:\/\/favicon.im\/hellogithub.com"
                         },
                         {
-                            "id": "site-15-28",
+                            "id": "site-15-29",
                             "title": "TopBook",
                             "description": "高效生活视频书",
                             "url": "https:\/\/topbook.cc\/",
                             "icon": "https:\/\/favicon.im\/topbook.cc"
                         },
                         {
-                            "id": "site-15-29",
+                            "id": "site-15-30",
                             "title": "异次元软件世界",
                             "description": "分享免费软件、网络应用与使用教程，覆盖 Windows、Mac、安卓与 iOS",
                             "url": "https:\/\/www.iplaysoft.com\/",
                             "icon": "https:\/\/favicon.im\/www.iplaysoft.com"
                         },
                         {
-                            "id": "site-15-30",
+                            "id": "site-15-31",
                             "title": "偷懒爱好者周刊",
                             "description": "偷懒爱好者周刊",
                             "url": "https:\/\/echosoar.github.io\/weekly\/",
                             "icon": "https:\/\/favicon.im\/echosoar.github.io"
                         },
                         {
-                            "id": "site-15-31",
+                            "id": "site-15-32",
                             "title": "科技爱好者周刊 ",
                             "description": "科技爱好者周刊",
                             "url": "https:\/\/www.ruanyifeng.com\/blog\/weekly\/",
                             "icon": "https:\/\/favicon.im\/www.ruanyifeng.com"
                         },
                         {
-                            "id": "site-15-32",
+                            "id": "site-15-33",
                             "title": "每周科技补全",
                             "description": "玄离 199 的每周科技补全",
                             "url": "https:\/\/xuanli199.github.io\/weekly\/",
                             "icon": "https:\/\/favicon.im\/xuanli199.github.io"
                         },
                         {
-                            "id": "site-15-33",
+                            "id": "site-15-34",
                             "title": "奇趣周刊",
                             "description": "奇趣周刊",
                             "url": "https:\/\/zishu.me\/weekly",
                             "icon": "https:\/\/favicon.im\/zishu.me"
                         },
                         {
-                            "id": "site-15-34",
+                            "id": "site-15-35",
                             "title": "技术周刊精选列表",
                             "description": "优质精选技术周刊、日刊、月刊，高质量信息流",
                             "url": "https:\/\/i.pixcat.cn\/ji-shu-zhou-kan-jing-xuan-lie-biao",
                             "icon": "https:\/\/favicon.im\/i.pixcat.cn"
                         },
                         {
-                            "id": "site-15-35",
+                            "id": "site-15-36",
                             "title": "1000UserGuide",
                             "description": "找到 1000 个种子用户",
                             "url": "https:\/\/r.pixcat.cn\/naxiaoduo\/1000UserGuide",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-15-36",
+                            "id": "site-15-37",
                             "title": "平替好物清单",
                             "description": "工厂源头或小微品牌生产的口碑平替好物",
                             "url": "https:\/\/r.pixcat.cn\/leonlucc\/awesome-alternative",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-15-37",
+                            "id": "site-15-38",
                             "title": "Awesome",
                             "description": "Awesome",
                             "url": "https:\/\/r.pixcat.cn\/sindresorhus\/awesome",
@@ -4170,111 +4177,118 @@
                         },
                         {
                             "id": "site-16-4",
+                            "title": "Find Blog👁发现博客",
+                            "description": "发现优秀的博客与创作者，收录博客文章筛选与博客相关资讯，内容同步自 Telegram 频道",
+                            "url": "https:\/\/broadcastchannel.pages.dev\/",
+                            "icon": "https:\/\/favicon.im\/broadcastchannel.pages.dev"
+                        },
+                        {
+                            "id": "site-16-5",
                             "title": "虫洞",
                             "description": "随机访问一个博客或网站",
                             "url": "https:\/\/www.foreverblog.cn\/go.html",
                             "icon": "https:\/\/favicon.im\/www.foreverblog.cn"
                         },
                         {
-                            "id": "site-16-5",
+                            "id": "site-16-6",
                             "title": "开往",
                             "description": "随机访问一个博客或网站",
                             "url": "https:\/\/www.travellings.cn\/go.html",
                             "icon": "https:\/\/favicon.im\/www.travellings.cn"
                         },
                         {
-                            "id": "site-16-6",
+                            "id": "site-16-7",
                             "title": "零度解说",
                             "description": "零度博客",
                             "url": "https:\/\/www.freedidi.com\/",
                             "icon": "https:\/\/favicon.im\/www.freedidi.com"
                         },
                         {
-                            "id": "site-16-7",
+                            "id": "site-16-8",
                             "title": "二叉树树",
                             "description": "二叉树树的博客",
                             "url": "https:\/\/2x.nz\/",
                             "icon": "https:\/\/favicon.im\/2x.nz"
                         },
                         {
-                            "id": "site-16-8",
+                            "id": "site-16-9",
                             "title": "二次寒树",
                             "description": "ECHSFXY",
                             "url": "https:\/\/echs.top\/",
                             "icon": "https:\/\/favicon.im\/echs.top"
                         },
                         {
-                            "id": "site-16-9",
+                            "id": "site-16-10",
                             "title": "小羿",
                             "description": "收录各种优秀软件",
                             "url": "https:\/\/www.xiaoyi.vc\/",
                             "icon": "https:\/\/favicon.im\/www.xiaoyi.vc"
                         },
                         {
-                            "id": "site-16-10",
+                            "id": "site-16-11",
                             "title": "雨夜回廊",
                             "description": "雨夜回廊",
                             "url": "https:\/\/myql.eu.org\/about",
                             "icon": "https:\/\/favicon.im\/myql.eu.org"
                         },
                         {
-                            "id": "site-16-11",
+                            "id": "site-16-12",
                             "title": "在下莫老师",
                             "description": "莫老师的附件表",
                             "url": "https:\/\/xn--ghqy5t5uf651b82d.com\/",
                             "icon": "https:\/\/favicon.im\/xn--ghqy5t5uf651b82d.com"
                         },
                         {
-                            "id": "site-16-12",
+                            "id": "site-16-13",
                             "title": "我不是咕咕鸽",
                             "description": "我不是咕咕鸽",
                             "url": "https:\/\/blog.laoda.de\/",
                             "icon": "https:\/\/favicon.im\/blog.laoda.de"
                         },
                         {
-                            "id": "site-16-13",
+                            "id": "site-16-14",
                             "title": "刘悦",
                             "description": "刘悦的技术博客",
                             "url": "https:\/\/v3u.cn\/",
                             "icon": "https:\/\/favicon.im\/v3u.cn"
                         },
                         {
-                            "id": "site-16-14",
+                            "id": "site-16-15",
                             "title": "小z博客",
                             "description": "小 z 博客",
                             "url": "https:\/\/blog.xiaoz.org\/",
                             "icon": "https:\/\/favicon.im\/blog.xiaoz.org"
                         },
                         {
-                            "id": "site-16-15",
+                            "id": "site-16-16",
                             "title": "缤纷彩虹",
                             "description": "彩虹云任务作者的博客",
                             "url": "http:\/\/blog.cccyun.cn\/",
                             "icon": "https:\/\/favicon.im\/blog.cccyun.cn"
                         },
                         {
-                            "id": "site-16-16",
+                            "id": "site-16-17",
                             "title": "Rat's Blog",
                             "description": "Rat's Blog",
                             "url": "https:\/\/www.moerats.com\/",
                             "icon": "https:\/\/favicon.im\/www.moerats.com"
                         },
                         {
-                            "id": "site-16-17",
+                            "id": "site-16-18",
                             "title": "笨猫博客",
                             "description": "笨猫博客",
                             "url": "https:\/\/www.nbmao.com\/",
                             "icon": "https:\/\/favicon.im\/www.nbmao.com"
                         },
                         {
-                            "id": "site-16-18",
+                            "id": "site-16-19",
                             "title": "Monlor's Blog",
                             "description": "Monlor's Blog",
                             "url": "https:\/\/www.monlor.com\/",
                             "icon": "https:\/\/favicon.im\/www.monlor.com"
                         },
                         {
-                            "id": "site-16-19",
+                            "id": "site-16-20",
                             "title": "夜法之书",
                             "description": "关于 Linux 开源，Nas，Docker，嵌入式，理财，BG 健身等主题",
                             "url": "https:\/\/blog.17lai.site\/",
