@@ -4296,13 +4296,20 @@
                         },
                         {
                             "id": "site-16-19",
+                            "title": "蚊帐",
+                            "description": "蚊子的技术与日常博客",
+                            "url": "https:\/\/mozz.ie\/",
+                            "icon": "https:\/\/favicon.im\/mozz.ie"
+                        },
+                        {
+                            "id": "site-16-20",
                             "title": "Monlor's Blog",
                             "description": "Monlor's Blog",
                             "url": "https:\/\/www.monlor.com\/",
                             "icon": "https:\/\/favicon.im\/www.monlor.com"
                         },
                         {
-                            "id": "site-16-20",
+                            "id": "site-16-21",
                             "title": "夜法之书",
                             "description": "关于 Linux 开源，Nas，Docker，嵌入式，理财，BG 健身等主题",
                             "url": "https:\/\/blog.17lai.site\/",
