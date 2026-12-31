@@ -1538,45 +1538,24 @@
                         },
                         {
                             "id": "site-5-34",
-                            "title": "免费AI工具箱",
-                            "description": "一切开始的地方，告别信息差",
-                            "url": "https:\/\/nav.laogou717.com\/",
-                            "icon": "https:\/\/favicon.im\/nav.laogou717.com"
-                        },
-                        {
-                            "id": "site-5-35",
                             "title": "AI工具导航 ①",
-                            "description": "AIGC 工具集",
-                            "url": "https:\/\/www.aigc.cn\/",
-                            "icon": "https:\/\/favicon.im\/www.aigc.cn"
-                        },
-                        {
-                            "id": "site-5-36",
-                            "title": "AI工具导航 ②",
                             "description": "AI 工具导航",
                             "url": "https:\/\/www.aiopenminds.com\/",
                             "icon": "https:\/\/favicon.im\/www.aiopenminds.com"
                         },
                         {
-                            "id": "site-5-37",
-                            "title": "AI工具导航 ③",
+                            "id": "site-5-35",
+                            "title": "AI工具导航 ②",
                             "description": "AI 工具导航",
                             "url": "https:\/\/okeiai.com\/zh\/tools",
                             "icon": "https:\/\/favicon.im\/okeiai.com"
                         },
                         {
-                            "id": "site-5-38",
-                            "title": "AI工具导航 ④",
+                            "id": "site-5-36",
+                            "title": "AI工具导航 ③",
                             "description": "AI 工具导航",
                             "url": "https:\/\/www.aigotools.com\/cn",
                             "icon": "https:\/\/favicon.im\/www.aigotools.com"
-                        },
-                        {
-                            "id": "site-5-39",
-                            "title": "AI工具导航 ⑤",
-                            "description": "AIHub 工具导航",
-                            "url": "https:\/\/www.aihub.cn\/",
-                            "icon": "https:\/\/favicon.im\/www.aihub.cn"
                         }
                     ]
                 }
