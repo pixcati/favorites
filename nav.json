@@ -3155,83 +3155,90 @@
                         },
                         {
                             "id": "site-11-4",
+                            "title": "Favicon 下载器",
+                            "description": "输入域名提取网站图标，支持多尺寸下载与免费 API",
+                            "url": "https:\/\/favicondl.com\/zh\/",
+                            "icon": "https:\/\/favicon.im\/favicondl.com"
+                        },
+                        {
+                            "id": "site-11-5",
                             "title": "CSS 筛选",
                             "description": "滤出 CSS 中被使用的部分",
                             "url": "https:\/\/uncss-online.com\/",
                             "icon": "https:\/\/favicon.im\/uncss-online.com"
                         },
                         {
-                            "id": "site-11-5",
+                            "id": "site-11-6",
                             "title": "JS 变萌",
                             "description": "萌系的 JS 加密",
                             "url": "https:\/\/utf-8.jp\/public\/aaencode.html",
                             "icon": "https:\/\/favicon.im\/utf-8.jp"
                         },
                         {
-                            "id": "site-11-6",
+                            "id": "site-11-7",
                             "title": "一言",
                             "description": "Hitokoto 一言",
                             "url": "https:\/\/hitokoto.cn\/",
                             "icon": "https:\/\/favicon.im\/hitokoto.cn"
                         },
                         {
-                            "id": "site-11-7",
+                            "id": "site-11-8",
                             "title": "APlayer",
                             "description": "APlayer 开源的播放器",
                             "url": "https:\/\/aplayer.js.org\/",
                             "icon": "https:\/\/favicon.im\/aplayer.js.org"
                         },
                         {
-                            "id": "site-11-8",
+                            "id": "site-11-9",
                             "title": "DPlayer",
                             "description": "DPlayer 开源的前端视频播放器",
                             "url": "https:\/\/dplayer.diygod.dev\/zh\/",
                             "icon": "https:\/\/favicon.im\/dplayer.diygod.dev"
                         },
                         {
-                            "id": "site-11-9",
+                            "id": "site-11-10",
                             "title": "MetingJS",
                             "description": "给 APlayer 加入了外链网易云等功能",
                             "url": "https:\/\/github.com\/metowolf\/MetingJS",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-11-10",
+                            "id": "site-11-11",
                             "title": "Npcink",
                             "description": "建站主题插件以及使用开发等教程",
                             "url": "https:\/\/www.npc.ink\/",
                             "icon": "https:\/\/favicon.im\/www.npc.ink"
                         },
                         {
-                            "id": "site-11-11",
+                            "id": "site-11-12",
                             "title": "念念不忘必有回响",
                             "description": "typecho 非官方网站",
                             "url": "https:\/\/typecho.work\/",
                             "icon": "https:\/\/favicon.im\/typecho.work"
                         },
                         {
-                            "id": "site-11-12",
+                            "id": "site-11-13",
                             "title": "我收藏的主题",
                             "description": "Github 上标星的主题、插件、衍生项目等",
                             "url": "https:\/\/github.com\/stars\/pixcati\/lists\/%E5%8D%9A%E5%AE%A2%E7%A8%8B%E5%BA%8F%E4%B8%8E%E4%B8%BB%E9%A2%98",
                             "icon": "https:\/\/favicon.im\/github.com"
                         },
                         {
-                            "id": "site-11-13",
+                            "id": "site-11-14",
                             "title": "Easy Hexo",
                             "description": "轻松入门 Hexo",
                             "url": "https:\/\/easyhexo.com\/",
                             "icon": "https:\/\/favicon.im\/easyhexo.com"
                         },
                         {
-                            "id": "site-11-14",
+                            "id": "site-11-15",
                             "title": "LitePress",
                             "description": "WordPress 本土化",
                             "url": "https:\/\/litepress.cn\/",
                             "icon": "https:\/\/favicon.im\/litepress.cn"
                         },
                         {
-                            "id": "site-11-15",
+                            "id": "site-11-16",
                             "title": "微信官方文档",
                             "description": "小程序、公众号等文档",
                             "url": "https:\/\/developers.weixin.qq.com\/doc\/",
