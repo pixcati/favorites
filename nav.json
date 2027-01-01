@@ -3079,7 +3079,7 @@
                         {
                             "id": "site-10-22",
                             "title": "JSDMirror",
-                            "description": "免费开源前端公共资源加速，兼容 jsDelivr，替换域名加速 npm 与 GitHub 静态资源",
+                            "description": "jsDelivr 镜像站点",
                             "url": "https:\/\/www.jsdmirror.com\/",
                             "icon": "https:\/\/favicon.im\/www.jsdmirror.com"
                         },
