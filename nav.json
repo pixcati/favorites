@@ -3085,14 +3085,14 @@
                         },
                         {
                             "id": "site-10-23",
-                            "title": "容器镜像监控",
+                            "title": "Docker镜像加速 ①",
                             "description": "Docker Hub 容器镜像源可用状态监控",
                             "url": "https:\/\/status.anye.xyz\/",
                             "icon": "https:\/\/favicon.im\/status.anye.xyz"
                         },
                         {
                             "id": "site-10-24",
-                            "title": "Docker镜像加速",
+                            "title": "Docker镜像加速 ②",
                             "description": "Docker Hub 加速",
                             "url": "https:\/\/www.wangdu.site\/course\/2109.html",
                             "icon": "https:\/\/favicon.im\/www.wangdu.site"
