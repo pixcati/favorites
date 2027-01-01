@@ -3078,41 +3078,48 @@
                         },
                         {
                             "id": "site-10-22",
-                            "title": "Docker镜像加速 ①",
-                            "description": "Docker Hub 加速",
-                            "url": "https:\/\/iui.su\/3635\/",
-                            "icon": "https:\/\/favicon.im\/iui.su"
+                            "title": "JSDMirror",
+                            "description": "免费开源前端公共资源加速，兼容 jsDelivr，替换域名加速 npm 与 GitHub 静态资源",
+                            "url": "https:\/\/www.jsdmirror.com\/",
+                            "icon": "https:\/\/favicon.im\/www.jsdmirror.com"
                         },
                         {
                             "id": "site-10-23",
-                            "title": "Docker镜像加速 ②",
+                            "title": "容器镜像监控",
+                            "description": "Docker Hub 容器镜像源可用状态监控",
+                            "url": "https:\/\/status.anye.xyz\/",
+                            "icon": "https:\/\/favicon.im\/status.anye.xyz"
+                        },
+                        {
+                            "id": "site-10-24",
+                            "title": "Docker镜像加速",
                             "description": "Docker Hub 加速",
                             "url": "https:\/\/www.wangdu.site\/course\/2109.html",
                             "icon": "https:\/\/favicon.im\/www.wangdu.site"
                         },
                         {
-                            "id": "site-10-24",
+                            "id": "site-10-25",
                             "title": "HF-Mirror",
                             "description": "Huggingface 镜像站",
                             "url": "https:\/\/hf-mirror.com\/",
                             "icon": "https:\/\/favicon.im\/hf-mirror.com"
                         },
                         {
-                            "id": "site-10-25",
+                            "id": "site-10-26",
                             "title": "ClawHub 镜像站",
                             "description": "ClawHub 中国官方镜像站，由火山引擎提供支持",
                             "url": "https:\/\/cn.clawhub-mirror.com\/",
                             "icon": "https:\/\/favicon.im\/cn.clawhub-mirror.com"
                         },
                         {
-                            "id": "site-10-26",
+                            "id": "site-10-27",
                             "title": "FydeOS",
                             "description": "基于 Chrome OS，同时支持安卓与 Linux 应用",
                             "url": "https:\/\/fydeos.com\/",
                             "icon": "https:\/\/favicon.im\/fydeos.com"
                         },
                         {
-                            "id": "site-10-27",
+                            "id": "site-10-28",
                             "title": "AnduinOS",
                             "description": "Win11 皮肤主题的 Ubuntu 系统",
                             "url": "https:\/\/www.anduinos.com\/",
