@@ -322,7 +322,6 @@
 			.projectItemRight img {
 				height: 39px;
 				width: 39px;
-				display: none;
 			}
 			footer {
 				position: absolute;
@@ -402,9 +401,6 @@
 			}
 			@media (max-width: 800px) {
 				.a .projectItemRight {
-					display: none;
-				}
-				.a .projectItemRight img {
 					display: none;
 				}
 				.a .projectItemLeft {
@@ -569,6 +565,7 @@
 	</script>
 
 	<script type="text/javascript">
+		const SHOW_ICONS = false;
 		fetch('nav.json')
 			.then(response => response.json())
 			.then(data => {
@@ -609,11 +606,13 @@
 						const projectItemRight = document.createElement('div');
 						projectItemRight.className = 'projectItemRight';
 
-						const img = document.createElement('img');
-						img.src = site.icon;
-						img.alt = site.name;
-
-						projectItemRight.appendChild(img);
+						if (SHOW_ICONS) {
+							const img = document.createElement('img');
+							img.src = site.icon;
+							img.alt = site.name;
+							img.loading = 'lazy';
+							projectItemRight.appendChild(img);
+						}
 
 						projectItem.appendChild(projectItemLeft);
 						projectItem.appendChild(projectItemRight);
