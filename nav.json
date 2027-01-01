@@ -2975,8 +2975,8 @@
                             "id": "site-10-7",
                             "title": "PVE",
                             "description": "Proxmox VE，在同环境同时跑任意多个系统",
-                            "url": "https:\/\/www.iplaysoft.com\/pve.html",
-                            "icon": "https:\/\/favicon.im\/www.iplaysoft.com"
+                            "url": "https:\/\/www.proxmox.com\/en\/products\/proxmox-virtual-environment\/overview",
+                            "icon": "https:\/\/favicon.im\/www.proxmox.com"
                         },
                         {
                             "id": "site-10-8",
