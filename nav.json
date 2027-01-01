@@ -3079,7 +3079,7 @@
                         {
                             "id": "site-10-22",
                             "title": "JSDMirror",
-                            "description": "jsDelivr 镜像站点",
+                            "description": "jsDelivr 镜像站点，热门资源边缘长期缓存，冷门按需回源",
                             "url": "https:\/\/www.jsdmirror.com\/",
                             "icon": "https:\/\/favicon.im\/www.jsdmirror.com"
                         },
