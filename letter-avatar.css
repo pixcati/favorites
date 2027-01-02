@@ -1,10 +1,10 @@
-.la-letter{color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.18);border-radius:50%}
-.la-0{background:linear-gradient(135deg,#42a5f5,#1e88e5)}.la-1{background:linear-gradient(135deg,#26a69a,#00897b)}
-.la-2{background:linear-gradient(135deg,#66bb6a,#43a047)}.la-3{background:linear-gradient(135deg,#9ccc65,#7cb342)}
-.la-4{background:linear-gradient(135deg,#ffa726,#fb8c00)}.la-5{background:linear-gradient(135deg,#ff7043,#f4511e)}
-.la-6{background:linear-gradient(135deg,#ef5350,#e53935)}.la-7{background:linear-gradient(135deg,#ec407a,#d81b60)}
-.la-8{background:linear-gradient(135deg,#ab47bc,#8e24aa)}.la-9{background:linear-gradient(135deg,#7e57c2,#5e35b1)}
-.la-10{background:linear-gradient(135deg,#5c6bc0,#3949ab)}.la-11{background:linear-gradient(135deg,#29b6f6,#039be5)}
-.la-12{background:linear-gradient(135deg,#26c6da,#00acc1)}.la-13{background:linear-gradient(135deg,#8d6e63,#6d4c41)}
-.la-14{background:linear-gradient(135deg,#78909c,#546e7a)}.la-15{background:linear-gradient(135deg,#d4a017,#b8860b)}
+.la-letter{display:flex;align-items:center;justify-content:center;width:100%;height:100%;color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.18)}
+.la-0{background:linear-gradient(135deg,#42a5f5,#1e88e5)!important}.la-1{background:linear-gradient(135deg,#26a69a,#00897b)!important}
+.la-2{background:linear-gradient(135deg,#66bb6a,#43a047)!important}.la-3{background:linear-gradient(135deg,#9ccc65,#7cb342)!important}
+.la-4{background:linear-gradient(135deg,#ffa726,#fb8c00)!important}.la-5{background:linear-gradient(135deg,#ff7043,#f4511e)!important}
+.la-6{background:linear-gradient(135deg,#ef5350,#e53935)!important}.la-7{background:linear-gradient(135deg,#ec407a,#d81b60)!important}
+.la-8{background:linear-gradient(135deg,#ab47bc,#8e24aa)!important}.la-9{background:linear-gradient(135deg,#7e57c2,#5e35b1)!important}
+.la-10{background:linear-gradient(135deg,#5c6bc0,#3949ab)!important}.la-11{background:linear-gradient(135deg,#29b6f6,#039be5)!important}
+.la-12{background:linear-gradient(135deg,#26c6da,#00acc1)!important}.la-13{background:linear-gradient(135deg,#8d6e63,#6d4c41)!important}
+.la-14{background:linear-gradient(135deg,#78909c,#546e7a)!important}.la-15{background:linear-gradient(135deg,#d4a017,#b8860b)!important}
 .dark .la-letter{filter:saturate(.88) brightness(.94)}
