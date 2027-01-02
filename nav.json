@@ -57,7 +57,7 @@
                             "title": "Go Music DL",
                             "description": "多平台音乐聚合搜索，支持网易云、QQ、酷狗、酷我、B 站、汽水、咪咕等",
                             "url": "https:\/\/music.zkkp.nyc.mn\/",
-                            "icon": "https:\/\/favicon.im\/music.zkkp.nyc.mn?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-0-7",
@@ -162,7 +162,7 @@
                             "title": "inpaint-web",
                             "description": "无需上传在浏览器端进行图像修复、抠图、超分辨率等",
                             "url": "https:\/\/inpaintweb.lxfater.com\/",
-                            "icon": "https:\/\/favicon.im\/inpaintweb.lxfater.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-0-22",
@@ -267,7 +267,7 @@
                             "title": "翻译图中文字",
                             "description": "一键翻译各类图片内文字",
                             "url": "https:\/\/cotrans.touhou.ai\/",
-                            "icon": "https:\/\/favicon.im\/cotrans.touhou.ai?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-1-9",
@@ -281,7 +281,7 @@
                             "title": "多引擎翻译 ②",
                             "description": "使用多个 AI 进行翻译",
                             "url": "https:\/\/openl.club\/",
-                            "icon": "https:\/\/favicon.im\/openl.club?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-1-11",
@@ -302,7 +302,7 @@
                             "title": "模拟手写签名",
                             "description": "模拟手写英文签名，可导出 SVG",
                             "url": "https:\/\/www.calligrapher.ai\/",
-                            "icon": "https:\/\/favicon.im\/www.calligrapher.ai?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-1-14",
@@ -414,7 +414,7 @@
                             "title": "路由器CPU性能排行",
                             "description": "硬路由多核加解密性能",
                             "url": "https:\/\/www.jamcz.com\/router\/",
-                            "icon": "https:\/\/favicon.im\/www.jamcz.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-1-30",
@@ -470,7 +470,7 @@
                             "title": "网页上都是简体",
                             "description": "网页上的繁体字都替换为简体",
                             "url": "https:\/\/gfork.zh-tw.eu.org\/zh-hans\/scripts\/378243",
-                            "icon": "https:\/\/favicon.im\/gfork.zh-tw.eu.org?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-1-38",
@@ -484,14 +484,14 @@
                             "title": "获取境外号卡 ②",
                             "description": "中国大陆可用境外 SIM 卡",
                             "url": "https:\/\/owomoe.net\/dev\/175.html",
-                            "icon": "https:\/\/favicon.im\/owomoe.net?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-1-40",
                             "title": "在线方格纸打印",
                             "description": "在线自定义打印多种类型的方格纸",
                             "url": "https:\/\/www.mygraphpaper.com\/index.php?lang=zh-hans",
-                            "icon": "https:\/\/favicon.im\/www.mygraphpaper.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-1-41",
@@ -533,7 +533,7 @@
                             "title": "URL Parser",
                             "description": "将网页转化为大模型可理解的格式",
                             "url": "https:\/\/www.urlparser.online\/",
-                            "icon": "https:\/\/favicon.im\/www.urlparser.online?throw-error-on-404=true"
+                            "icon": ""
                         }
                     ]
                 }
@@ -624,7 +624,7 @@
                             "title": "IPFS文件床",
                             "description": "基于 IPFS 的图床与文件存储服务",
                             "url": "https:\/\/cdn.ipfsscan.io\/",
-                            "icon": "https:\/\/favicon.im\/cdn.ipfsscan.io?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-2-11",
@@ -1030,7 +1030,7 @@
                             "title": "一键安装Kangle",
                             "description": "一键安装 Kangle+Ep+Mysql",
                             "url": "http:\/\/kangle.cccyun.cn\/",
-                            "icon": "https:\/\/favicon.im\/kangle.cccyun.cn?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-4-14",
@@ -1618,7 +1618,7 @@
                             "title": "日夸壁纸",
                             "description": "手机、电脑高清壁纸分享",
                             "url": "https:\/\/www.rikua.com\/",
-                            "icon": "https:\/\/favicon.im\/www.rikua.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-6-5",
@@ -1793,7 +1793,7 @@
                             "title": "Adobe系列下载 ②",
                             "description": "获取 Adobe 全家桶",
                             "url": "http:\/\/adobe.v404.cn\/adobe\/",
-                            "icon": "https:\/\/favicon.im\/adobe.v404.cn?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-7-6",
@@ -1842,7 +1842,7 @@
                             "title": "免费无广软件代替品",
                             "description": "12 类装机痛点的免费无广告替代软件实测对比，附本地在线工具",
                             "url": "https:\/\/aa8601213213.github.io\/free-no-ads-tools-2026\/zh\/",
-                            "icon": "https:\/\/favicon.im\/aa8601213213.github.io?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-7-13",
@@ -1870,7 +1870,7 @@
                             "title": "二次寒树的书签",
                             "description": "优质的软件、工具推荐列表",
                             "url": "https:\/\/web.echs.top\/links\/",
-                            "icon": "https:\/\/favicon.im\/web.echs.top?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-7-17",
@@ -2199,7 +2199,7 @@
                             "title": "EmulatorJS",
                             "description": "网页复古游戏模拟器",
                             "url": "https:\/\/www.emulatorjs.com\/",
-                            "icon": "https:\/\/favicon.im\/www.emulatorjs.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-8-13",
@@ -2360,7 +2360,7 @@
                             "title": "Cemu Guide",
                             "description": "Wii U 模拟器",
                             "url": "https:\/\/cemu.cfw.guide\/",
-                            "icon": "https:\/\/favicon.im\/cemu.cfw.guide?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-8-36",
@@ -2381,7 +2381,7 @@
                             "title": "RetroArch",
                             "description": "跨平台 38 合 1 全能模拟器",
                             "url": "https:\/\/www.retroarch.com\/",
-                            "icon": "https:\/\/favicon.im\/www.retroarch.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-8-39",
@@ -2465,7 +2465,7 @@
                             "title": "Ballance",
                             "description": "平衡球资源整合",
                             "url": "https:\/\/ballance.jxpxxzj.cn\/wiki\/Ballance%E5%90%A7%E5%AF%BC%E8%88%AA%E8%B4%B4",
-                            "icon": "https:\/\/favicon.im\/ballance.jxpxxzj.cn?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-8-51",
@@ -2521,7 +2521,7 @@
                             "title": "APK 搜索器",
                             "description": "从多个来源搜索安卓应用，支持分包合并、加速下载与 MCP 调用",
                             "url": "https:\/\/apk.pixcat.cn",
-                            "icon": "https:\/\/favicon.im\/apk.pixcat.cn?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-9-1",
@@ -2619,7 +2619,7 @@
                             "title": "安卓玩机合集 ①",
                             "description": "adb、fastboot 以及各厂商驱动与官方刷机包",
                             "url": "https:\/\/www.jamcz.com\/tutorial\/wanji\/",
-                            "icon": "https:\/\/favicon.im\/www.jamcz.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-9-15",
@@ -2668,14 +2668,14 @@
                             "title": "晨钟酱",
                             "description": "搞机利器套餐",
                             "url": "https:\/\/www.jamcz.com\/",
-                            "icon": "https:\/\/favicon.im\/www.jamcz.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-9-22",
                             "title": "梦魇兽",
                             "description": "梦魇兽的个人中心",
                             "url": "https:\/\/nightmare.press\/",
-                            "icon": "https:\/\/favicon.im\/nightmare.press?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-9-23",
@@ -2710,7 +2710,7 @@
                             "title": "搞机助手 R",
                             "description": "搞机助手最新重制版",
                             "url": "https:\/\/gjzsr.com\/",
-                            "icon": "https:\/\/favicon.im\/gjzsr.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-9-28",
@@ -2745,7 +2745,7 @@
                             "title": "VMOS Pro",
                             "description": "获取新版本的 VMOS Pro 解锁版",
                             "url": "https:\/\/423down.lanzouo.com\/b0f1fns7a",
-                            "icon": "https:\/\/favicon.im\/423down.lanzouo.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-9-33",
@@ -3025,7 +3025,7 @@
                             "title": "黑苹果",
                             "description": "MacOS 镜像",
                             "url": "https:\/\/mackext.com\/category\/macos\/",
-                            "icon": "https:\/\/favicon.im\/mackext.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-10-15",
@@ -3081,7 +3081,7 @@
                             "title": "JSDMirror",
                             "description": "jsDelivr 镜像站点，热门资源边缘长期缓存，冷门按需回源",
                             "url": "https:\/\/www.jsdmirror.com\/",
-                            "icon": "https:\/\/favicon.im\/www.jsdmirror.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-10-23",
@@ -3186,7 +3186,7 @@
                             "title": "JS 变萌",
                             "description": "萌系的 JS 加密",
                             "url": "https:\/\/utf-8.jp\/public\/aaencode.html",
-                            "icon": "https:\/\/favicon.im\/utf-8.jp?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-11-7",
@@ -3200,7 +3200,7 @@
                             "title": "APlayer",
                             "description": "APlayer 开源的播放器",
                             "url": "https:\/\/aplayer.js.org\/",
-                            "icon": "https:\/\/favicon.im\/aplayer.js.org?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-11-9",
@@ -3466,7 +3466,7 @@
                             "title": "磁力链接预览工具",
                             "description": "在线解析磁力链接",
                             "url": "https:\/\/magnet.pages.dev\/",
-                            "icon": "https:\/\/favicon.im\/magnet.pages.dev?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-13-13",
@@ -3536,7 +3536,7 @@
                             "title": "电子书下载宝库",
                             "description": "24000 余本电子书免费下载，支持 epub、mobi、azw3 格式",
                             "url": "https:\/\/jbiaojerry.github.io\/ebook-treasure-chest\/",
-                            "icon": "https:\/\/favicon.im\/jbiaojerry.github.io?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-14-6",
@@ -3753,7 +3753,7 @@
                             "title": "安娜的档案",
                             "description": "37668190 本图书、105786988 篇论文",
                             "url": "https:\/\/zh.annas-archive.org\/",
-                            "icon": "https:\/\/favicon.im\/zh.annas-archive.org?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-14-37",
@@ -3781,7 +3781,7 @@
                             "title": "CookLikeHOC",
                             "description": "像老乡鸡那样做菜",
                             "url": "https:\/\/cooklikehoc.soilzhu.su\/",
-                            "icon": "https:\/\/favicon.im\/cooklikehoc.soilzhu.su?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-14-41",
@@ -3795,21 +3795,21 @@
                             "title": "人生进阶指南",
                             "description": "AI 时代终身学习指南，持续学习、真实项目与人生进阶",
                             "url": "https:\/\/byoungd.github.io\/up\/",
-                            "icon": "https:\/\/favicon.im\/byoungd.github.io?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-14-43",
                             "title": "高性价比人生指南",
                             "description": "用最少的钱、时间和精力换回寿命、金钱和人身自由",
                             "url": "https:\/\/eternity4719.github.io\/HowToLiveBetter\/",
-                            "icon": "https:\/\/favicon.im\/eternity4719.github.io?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-14-44",
                             "title": "人间防骗指南",
                             "description": "常见骗局逐个拆解，附真实案例与自查清单",
                             "url": "https:\/\/qerssd.github.io\/HowToAvoidScams\/",
-                            "icon": "https:\/\/favicon.im\/qerssd.github.io?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-14-45",
@@ -3921,14 +3921,14 @@
                             "title": "小棉袄的百味人生",
                             "description": "每日推荐软件与网站，按月汇总",
                             "url": "https:\/\/haikuoshijie.cn\/",
-                            "icon": "https:\/\/favicon.im\/haikuoshijie.cn?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-15-4",
                             "title": " webhub123",
                             "description": "分享和管理互联网好站，浏览他人收录的网站集合",
                             "url": "https:\/\/www.webhub123.com\/#\/home\/more",
-                            "icon": "https:\/\/favicon.im\/www.webhub123.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-15-5",
@@ -4131,7 +4131,7 @@
                             "title": "偷懒爱好者周刊",
                             "description": "偷懒爱好者周刊",
                             "url": "https:\/\/echosoar.github.io\/weekly\/",
-                            "icon": "https:\/\/favicon.im\/echosoar.github.io?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-15-34",
@@ -4145,7 +4145,7 @@
                             "title": "每周科技补全",
                             "description": "玄离 199 的每周科技补全",
                             "url": "https:\/\/xuanli199.github.io\/weekly\/",
-                            "icon": "https:\/\/favicon.im\/xuanli199.github.io?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-15-36",
@@ -4285,7 +4285,7 @@
                             "title": "在下莫老师",
                             "description": "莫老师的附件表",
                             "url": "https:\/\/xn--ghqy5t5uf651b82d.com\/",
-                            "icon": "https:\/\/favicon.im\/xn--ghqy5t5uf651b82d.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-16-13",
@@ -4404,7 +4404,7 @@
                             "title": "佛教经典",
                             "description": "佛经原文、注音、白话文等资料",
                             "url": "http:\/\/www.xuefo9.net\/jz\/all.asp",
-                            "icon": "https:\/\/favicon.im\/www.xuefo9.net?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-17-6",
@@ -4439,7 +4439,7 @@
                             "title": "繁盛梦",
                             "description": "探索古墨西哥托尔特克智慧与修行之道",
                             "url": "https:\/\/m.blossomdreaming.com\/",
-                            "icon": "https:\/\/favicon.im\/m.blossomdreaming.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-17-11",
@@ -4600,7 +4600,7 @@
                             "title": "月球地图",
                             "description": "嫦娥二号 7 米分辨率全月图",
                             "url": "https:\/\/ce2.greensea.org\/",
-                            "icon": "https:\/\/favicon.im\/ce2.greensea.org?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-18-9",
@@ -4670,7 +4670,7 @@
                             "title": "万物皆可旋转",
                             "description": "万物皆可旋转",
                             "url": "https:\/\/bugteas.github.io\/nugget_speens_h5\/index.html",
-                            "icon": "https:\/\/favicon.im\/bugteas.github.io?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-18-19",
@@ -4684,7 +4684,7 @@
                             "title": "真实地址生成器",
                             "description": "Real Address Generator",
                             "url": "https:\/\/realaddress.fuyiran.com\/",
-                            "icon": "https:\/\/favicon.im\/realaddress.fuyiran.com?throw-error-on-404=true"
+                            "icon": ""
                         },
                         {
                             "id": "site-18-21",
