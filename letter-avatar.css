@@ -1,4 +1,4 @@
-.la-letter{display:flex;align-items:center;justify-content:center;width:100%;height:100%;color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.18)}
+.la-letter{display:flex;align-items:center;justify-content:center;width:24px;height:24px;flex:none;margin:auto;border-radius:6px;font-size:13px;line-height:1;color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.18)}
 .la-0{background:linear-gradient(135deg,#42a5f5,#1e88e5)!important}.la-1{background:linear-gradient(135deg,#26a69a,#00897b)!important}
 .la-2{background:linear-gradient(135deg,#66bb6a,#43a047)!important}.la-3{background:linear-gradient(135deg,#9ccc65,#7cb342)!important}
 .la-4{background:linear-gradient(135deg,#ffa726,#fb8c00)!important}.la-5{background:linear-gradient(135deg,#ff7043,#f4511e)!important}
